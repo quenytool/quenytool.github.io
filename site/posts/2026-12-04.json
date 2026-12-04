@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-04",
+  "repos": [
+    {
+      "name": "elementalsouls/Claude-BugHunter",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "desc": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "lang": "Python",
+      "stars_today": "1,422 stars today",
+      "total_stars": "34,485",
+      "forks": "3,373"
+    },
+    {
+      "name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "desc": "An agentic skills framework & software development methodology that works.",
+      "lang": "Shell",
+      "stars_today": "904 stars today",
+      "total_stars": "332,274",
+      "forks": "29,729"
+    },
+    {
+      "name": "HKUDS/CLI-Anything",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "desc": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+      "lang": "Python",
+      "stars_today": "585 stars today",
+      "total_stars": "70,559",
+      "forks": "6,615"
+    },
+    {
+      "name": "jingyaogong/minimind",
+      "url": "https://github.com/jingyaogong/minimind",
+      "desc": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+      "lang": "Python",
+      "stars_today": "513 stars today",
+      "total_stars": "75,298",
+      "forks": "9,974"
+    },
+    {
+      "name": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "desc": "Cursor plugin specification and official plugins",
+      "lang": "TypeScript",
+      "stars_today": "290 stars today",
+      "total_stars": "21,380",
+      "forks": "2,532"
+    },
+    {
+      "name": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "desc": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "lang": "TypeScript",
+      "stars_today": "966 stars today",
+      "total_stars": "216,272",
+      "forks": "11,538"
+    },
+    {
+      "name": "nginx/nginx",
+      "url": "https://github.com/nginx/nginx",
+      "desc": "The official NGINX Open Source repository.",
+      "lang": "C",
+      "stars_today": "119 stars today",
+      "total_stars": "34,358",
+      "forks": "8,695"
+    },
+    {
+      "name": "openvinotoolkit/openvino",
+      "url": "https://github.com/openvinotoolkit/openvino",
+      "desc": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+      "lang": "C++",
+      "stars_today": "126 stars today",
+      "total_stars": "13,748",
+      "forks": "4,051"
+    },
+    {
+      "name": "cathrynlavery/diagram-design",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "desc": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "lang": "HTML",
+      "stars_today": "759 stars today",
+      "total_stars": "78,593",
+      "forks": "5,464"
+    },
+    {
+      "name": "mvanhorn/last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "desc": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+      "lang": "Python",
+      "stars_today": "689 stars today",
+      "total_stars": "80,237",
+      "forks": "7,392"
+    },
+    {
+      "name": "google-labs-code/stitch-skills",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "desc": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "lang": "TypeScript",
+      "stars_today": "490 stars today",
+      "total_stars": "16,142",
+      "forks": "1,846"
+    },
+    {
+      "name": "mjmirza/app-store-compliance",
+      "url": "https://github.com/mjmirza/app-store-compliance",
+      "desc": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+      "lang": "Shell",
+      "stars_today": "402 stars today",
+      "total_stars": "10,971",
+      "forks": "890"
+    },
+    {
+      "name": "Tracer-Cloud/opensre",
+      "url": "https://github.com/Tracer-Cloud/opensre",
+      "desc": "The open-source agent for CI/CD reliability.",
+      "lang": "Python",
+      "stars_today": "365 stars today",
+      "total_stars": "18,035",
+      "forks": "2,423"
+    },
+    {
+      "name": "toeverything/AFFiNE",
+      "url": "https://github.com/toeverything/AFFiNE",
+      "desc": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
+      "lang": "TypeScript",
+      "stars_today": "446 stars today",
+      "total_stars": "82,161",
+      "forks": "6,168"
+    },
+    {
+      "name": "XiaoYouChR/Ghost-Downloader-3",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+      "desc": "The only downloader you need. 下载器的集大成者。",
+      "lang": "Python",
+      "stars_today": "833 stars today",
+      "total_stars": "24,282",
+      "forks": "1,716"
+    },
+    {
+      "name": "zhouxiaoka/autoclip",
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "desc": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+      "lang": "Python",
+      "stars_today": "694 stars today",
+      "total_stars": "21,588",
+      "forks": "2,989"
+    }
+  ],
+  "blog_md": "# ⚡️ GitHub 热搜榜 2026-12-04：Claude-BugHunter 让 1,422 stars today 个开发者点了收藏\n\n> 📅 2026-12-04  |  🔍 共收录 16 个热门项目\n\n众所周知，GitHub Trending 是程序员界的「今日头条」。今日头条播报开始 📢\n\n---\n\n## 📊 今日统计\n\n主力语言：**Python**: 7 | **TypeScript**: 4 | **Shell**: 2 | **C**: 1 | **C++**: 1\n\n> Python 再次上榜。简单、优雅，唯一的问题是缩进错了会爆炸 🐍\n\n---\n\n## 🔥 热门项目 Top 10\n\n### 1. elementalsouls/Claude-BugHunter\n\n**elementalsouls/Claude-BugHunter** — A Claude Code skill bundle for bug hunting and external red-team work - 85 skill...  1,422 stars today 人今天被这个项目征服。它的存在证明了：好代码不需要 README 写三页。\n\n⭐ 1,422 stars today | 📦 总星 34,485 | 🍴 3,373 | 💻 Python\n[🔗 查看项目](https://github.com/elementalsouls/Claude-BugHunter)\n\n### 2. obra/superpowers\n\n**obra/superpowers** — 用 Shell 写就。今天获得了 904 stars today 颗星，证明 Shell 还活着且活得挺好。\n\n⭐ 904 stars today | 📦 总星 332,274 | 🍴 29,729 | 💻 Shell\n[🔗 查看项目](https://github.com/obra/superpowers)\n\n### 3. HKUDS/CLI-Anything\n\n**HKUDS/CLI-Anything** — \"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://c... 翻译成人话就是：又一个「简单、快速、强大」的东西，而且这次可能是真的。\n\n⭐ 585 stars today | 📦 总星 70,559 | 🍴 6,615 | 💻 Python\n[🔗 查看项目](https://github.com/HKUDS/CLI-Anything)\n\n### 4. jingyaogong/minimind\n\n**jingyaogong/minimind** — 如果你还没 star，那你可能错过了今天的船票。513 stars today 人已经上船了。\n\n⭐ 513 stars today | 📦 总星 75,298 | 🍴 9,974 | 💻 Python\n[🔗 查看项目](https://github.com/jingyaogong/minimind)\n\n### 5. cursor/plugins\n\n**cursor/plugins** — TypeScript 写的，当然好（不是）。Cursor plugin specification and official plugins...  290 stars today 人表示「先 star 为敬」。\n\n⭐ 290 stars today | 📦 总星 21,380 | 🍴 2,532 | 💻 TypeScript\n[🔗 查看项目](https://github.com/cursor/plugins)\n\n### 6. firecrawl/firecrawl\n\n**firecrawl/firecrawl** — 如果你还没 star，那你可能错过了今天的船票。966 stars today 人已经上船了。\n\n⭐ 966 stars today | 📦 总星 216,272 | 🍴 11,538 | 💻 TypeScript\n[🔗 查看项目](https://github.com/firecrawl/firecrawl)\n\n### 7. nginx/nginx\n\n**nginx/nginx** — 用 C 写就。今天获得了 119 stars today 颗星，证明 C 还活着且活得挺好。\n\n⭐ 119 stars today | 📦 总星 34,358 | 🍴 8,695 | 💻 C\n[🔗 查看项目](https://github.com/nginx/nginx)\n\n### 8. openvinotoolkit/openvino\n\n**openvinotoolkit/openvino** — OpenVINO™ is an open source toolkit for optimizing and deploying AI inference...  126 stars today 人今天被这个项目征服。它的存在证明了：好代码不需要 README 写三页。\n\n⭐ 126 stars today | 📦 总星 13,748 | 🍴 4,051 | 💻 C++\n[🔗 查看项目](https://github.com/openvinotoolkit/openvino)\n\n### 9. cathrynlavery/diagram-design\n\n**cathrynlavery/diagram-design** — Editorial diagram design for Claude Code, Codex, GitHub Copilot, Curso... 翻译成人话就是：又一个「简单、快速、强大」的东西，而且这次可能是真的。\n\n⭐ 759 stars today | 📦 总星 78,593 | 🍴 5,464 | 💻 HTML\n[🔗 查看项目](https://github.com/cathrynlavery/diagram-design)\n\n### 10. mvanhorn/last30days-skill\n\n**mvanhorn/last30days-skill** — Python 写的，当然好（不是）。The #1 agentic social search engine. AI agent skill that res...  689 stars today 人表示「先 star 为敬」。\n\n⭐ 689 stars today | 📦 总星 80,237 | 🍴 7,392 | 💻 Python\n[🔗 查看项目](https://github.com/mvanhorn/last30days-skill)\n\n---\n\n## 🫡 荣誉提名\n\n- **google-labs-code/stitch-skills** — A library of Agent Skills designed to work with the Stitch MCP server. Each skil...  ⭐ 490 stars today\n- **mjmirza/app-store-compliance** — Avoid common App Store and Google Play rejections. Open playbook and pre-submiss...  ⭐ 402 stars today\n- **Tracer-Cloud/opensre** — The open-source agent for CI/CD reliability.  ⭐ 365 stars today\n- **toeverything/AFFiNE** — There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-ge...  ⭐ 446 stars today\n- **XiaoYouChR/Ghost-Downloader-3** — The only downloader you need. 下载器的集大成者。  ⭐ 833 stars today\n\n---\n\n散会！今天又有 N 个新项目加入了你的「迟早会看」收藏夹。我懂的。\n\n---\n\n*🤖 本文由自动化脚本生成。幽默感如有冒犯，纯属巧合。数据来源：github.com/trending*",
+  "generated_at": "2026-12-04T01:23:13.233720+00:00"
+}
