@@ -1,0 +1,133 @@
+{
+  "date": "2026-12-06",
+  "repos": [
+    {
+      "name": "Infisical/infisical",
+      "url": "https://github.com/Infisical/infisical",
+      "desc": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "lang": "TypeScript",
+      "stars_today": "499 stars today",
+      "total_stars": "32,168",
+      "forks": "2,735"
+    },
+    {
+      "name": "jundot/omlx",
+      "url": "https://github.com/jundot/omlx",
+      "desc": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "lang": "Python",
+      "stars_today": "81 stars today",
+      "total_stars": "24,565",
+      "forks": "2,363"
+    },
+    {
+      "name": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "desc": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "lang": "Python",
+      "stars_today": "181 stars today",
+      "total_stars": "81,350",
+      "forks": "7,683"
+    },
+    {
+      "name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+      "lang": "Shell",
+      "stars_today": "1,125 stars today",
+      "total_stars": "340,745",
+      "forks": "28,912"
+    },
+    {
+      "name": "bitcoin/bitcoin",
+      "url": "https://github.com/bitcoin/bitcoin",
+      "desc": "Bitcoin Core integration/staging tree",
+      "lang": "C++",
+      "stars_today": "307 stars today",
+      "total_stars": "91,376",
+      "forks": "39,668"
+    },
+    {
+      "name": "Niko1221/Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "desc": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "lang": "C++",
+      "stars_today": "804 stars today",
+      "total_stars": "52,357",
+      "forks": "6,062"
+    },
+    {
+      "name": "ggml-org/llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "desc": "LLM inference in C/C++",
+      "lang": "C++",
+      "stars_today": "173 stars today",
+      "total_stars": "137,758",
+      "forks": "26,695"
+    },
+    {
+      "name": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "desc": "Cursor plugin specification and official plugins",
+      "lang": "TypeScript",
+      "stars_today": "274 stars today",
+      "total_stars": "21,978",
+      "forks": "2,767"
+    },
+    {
+      "name": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "desc": "The Open Standard for Generative UI",
+      "lang": "TypeScript",
+      "stars_today": "964 stars today",
+      "total_stars": "18,532",
+      "forks": "1,352"
+    },
+    {
+      "name": "Alishahryar1/free-claude-code",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "desc": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "lang": "Python",
+      "stars_today": "397 stars today",
+      "total_stars": "77,532",
+      "forks": "12,114"
+    },
+    {
+      "name": "figma/mcp-server-guide",
+      "url": "https://github.com/figma/mcp-server-guide",
+      "desc": "A guide on how to use the Figma MCP server",
+      "lang": "Python",
+      "stars_today": "14 stars today",
+      "total_stars": "2,452",
+      "forks": "309"
+    },
+    {
+      "name": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "desc": "Chrome DevTools for coding agents",
+      "lang": "TypeScript",
+      "stars_today": "345 stars today",
+      "total_stars": "61,103",
+      "forks": "5,053"
+    },
+    {
+      "name": "VoltAgent/awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "desc": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "lang": "Unknown",
+      "stars_today": "1,600 stars today",
+      "total_stars": "135,188",
+      "forks": "14,851"
+    },
+    {
+      "name": "ArnasDon/wacrm",
+      "url": "https://github.com/ArnasDon/wacrm",
+      "desc": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+      "lang": "TypeScript",
+      "stars_today": "167 stars today",
+      "total_stars": "3,355",
+      "forks": "7,374"
+    }
+  ],
+  "blog_md": "# 🌍 GitHub 今日战报：谁在提交代码，谁在制造 issue\n\n> 📅 2026-12-06  |  🔍 共收录 14 个热门项目\n\n警告：以下内容可能导致大量 star 行为、clone 冲动以及「我也能做」的幻觉。请谨慎阅读 ⚠️\n\n---\n\n## 📊 今日统计\n\n主力语言：**TypeScript**: 5 | **Python**: 4 | **C++**: 3 | **Shell**: 1 | **Unknown**: 1\n\n> TypeScript 项目上榜。类型安全的快乐，只有写过 any 的人才能体会。\n\n---\n\n## 🔥 热门项目 Top 10\n\n### 1. Infisical/infisical\n\n**Infisical/infisical** — Infisical is the open-source platform for securing secrets, certificates, access...  499 stars today 人今天被这个项目征服。它的存在证明了：好代码不需要 README 写三页。\n\n⭐ 499 stars today | 📦 总星 32,168 | 🍴 2,735 | 💻 TypeScript\n[🔗 查看项目](https://github.com/Infisical/infisical)\n\n### 2. jundot/omlx\n\n**jundot/omlx** — 如果你还没 star，那你可能错过了今天的船票。81 stars today 人已经上船了。\n\n⭐ 81 stars today | 📦 总星 24,565 | 🍴 2,363 | 💻 Python\n[🔗 查看项目](https://github.com/jundot/omlx)\n\n### 3. unslothai/unsloth\n\n**unslothai/unsloth** — Python 写的，当然好（不是）。Local UI to run and train LLMs and diffusion models. Support...  181 stars today 人表示「先 star 为敬」。\n\n⭐ 181 stars today | 📦 总星 81,350 | 🍴 7,683 | 💻 Python\n[🔗 查看项目](https://github.com/unslothai/unsloth)\n\n### 4. mattpocock/skills\n\n**mattpocock/skills** 今天拿了 1,125 stars today 颗星星，比某些人一辈子拿的赞还多 ⭐\n\n⭐ 1,125 stars today | 📦 总星 340,745 | 🍴 28,912 | 💻 Shell\n[🔗 查看项目](https://github.com/mattpocock/skills)\n\n### 5. bitcoin/bitcoin\n\n**bitcoin/bitcoin** — Bitcoin Core integration/staging tree... 翻译成人话就是：又一个「简单、快速、强大」的东西，而且这次可能是真的。\n\n⭐ 307 stars today | 📦 总星 91,376 | 🍴 39,668 | 💻 C++\n[🔗 查看项目](https://github.com/bitcoin/bitcoin)\n\n### 6. Niko1221/Strata\n\n**Niko1221/Strata** — C++ 写的，当然好（不是）。Big AI models on any consumer hardware: one-click install fo...  804 stars today 人表示「先 star 为敬」。\n\n⭐ 804 stars today | 📦 总星 52,357 | 🍴 6,062 | 💻 C++\n[🔗 查看项目](https://github.com/Niko1221/Strata)\n\n### 7. ggml-org/llama.cpp\n\n**ggml-org/llama.cpp** 今天拿了 173 stars today 颗星星，比某些人一辈子拿的赞还多 ⭐\n\n⭐ 173 stars today | 📦 总星 137,758 | 🍴 26,695 | 💻 C++\n[🔗 查看项目](https://github.com/ggml-org/llama.cpp)\n\n### 8. cursor/plugins\n\n**cursor/plugins** — Cursor plugin specification and official plugins... 翻译成人话就是：又一个「简单、快速、强大」的东西，而且这次可能是真的。\n\n⭐ 274 stars today | 📦 总星 21,978 | 🍴 2,767 | 💻 TypeScript\n[🔗 查看项目](https://github.com/cursor/plugins)\n\n### 9. thesysdev/openui\n\n**thesysdev/openui** — The Open Standard for Generative UI... 翻译成人话就是：又一个「简单、快速、强大」的东西，而且这次可能是真的。\n\n⭐ 964 stars today | 📦 总星 18,532 | 🍴 1,352 | 💻 TypeScript\n[🔗 查看项目](https://github.com/thesysdev/openui)\n\n### 10. Alishahryar1/free-claude-code\n\n**Alishahryar1/free-claude-code** — Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCod...  听起来像个周末项目，但它已经有 77,532 总星了。周末项目，认真的吗？\n\n⭐ 397 stars today | 📦 总星 77,532 | 🍴 12,114 | 💻 Python\n[🔗 查看项目](https://github.com/Alishahryar1/free-claude-code)\n\n---\n\n## 🫡 荣誉提名\n\n- **figma/mcp-server-guide** — A guide on how to use the Figma MCP server  ⭐ 14 stars today\n- **ChromeDevTools/chrome-devtools-mcp** — Chrome DevTools for coding agents  ⭐ 345 stars today\n- **VoltAgent/awesome-design-md** — A collection of DESIGN.md files analysis by popular brand design systems. Drop o...  ⭐ 1,600 stars today\n- **ArnasDon/wacrm** — Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipeline...  ⭐ 167 stars today\n\n---\n\n如果你觉得这些项目不够有趣，不妨自己造一个——然后你就会发现，GitHub Trending 上的项目背后都是无数个不眠之夜。🌙\n\n---\n\n*🤖 本文由自动化脚本生成。幽默感如有冒犯，纯属巧合。数据来源：github.com/trending*",
+  "generated_at": "2026-12-06T08:01:34.238014+00:00"
+}
