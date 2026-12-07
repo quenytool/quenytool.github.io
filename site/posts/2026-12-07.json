@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-07",
+  "repos": [
+    {
+      "name": "Niko1221/Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "desc": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "lang": "C++",
+      "stars_today": "1,170 stars today",
+      "total_stars": "55,042",
+      "forks": "6,353"
+    },
+    {
+      "name": "bitcoin/bitcoin",
+      "url": "https://github.com/bitcoin/bitcoin",
+      "desc": "Bitcoin Core integration/staging tree",
+      "lang": "C++",
+      "stars_today": "276 stars today",
+      "total_stars": "91,895",
+      "forks": "39,779"
+    },
+    {
+      "name": "andrewyng/openworker",
+      "url": "https://github.com/andrewyng/openworker",
+      "desc": "",
+      "lang": "Python",
+      "stars_today": "427 stars today",
+      "total_stars": "21,678",
+      "forks": "3,196"
+    },
+    {
+      "name": "jundot/omlx",
+      "url": "https://github.com/jundot/omlx",
+      "desc": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "lang": "Python",
+      "stars_today": "306 stars today",
+      "total_stars": "24,861",
+      "forks": "2,469"
+    },
+    {
+      "name": "jesdga95/basalt",
+      "url": "https://github.com/jesdga95/basalt",
+      "desc": "Local inference engine optimized for NVIDIA Blackwell",
+      "lang": "C++",
+      "stars_today": "304 stars today",
+      "total_stars": "3,658",
+      "forks": "690"
+    },
+    {
+      "name": "Infisical/infisical",
+      "url": "https://github.com/Infisical/infisical",
+      "desc": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "lang": "TypeScript",
+      "stars_today": "702 stars today",
+      "total_stars": "32,771",
+      "forks": "2,843"
+    },
+    {
+      "name": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "desc": "Chrome DevTools for coding agents",
+      "lang": "TypeScript",
+      "stars_today": "405 stars today",
+      "total_stars": "61,523",
+      "forks": "5,148"
+    },
+    {
+      "name": "RinDig/icm-architect",
+      "url": "https://github.com/RinDig/icm-architect",
+      "desc": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "lang": "Python",
+      "stars_today": "2,723 stars today",
+      "total_stars": "7,730",
+      "forks": "699"
+    },
+    {
+      "name": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "desc": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "lang": "Python",
+      "stars_today": "476 stars today",
+      "total_stars": "81,834",
+      "forks": "7,789"
+    },
+    {
+      "name": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "desc": "The Open Standard for Generative UI",
+      "lang": "TypeScript",
+      "stars_today": "1,056 stars today",
+      "total_stars": "19,802",
+      "forks": "1,501"
+    },
+    {
+      "name": "ArnasDon/wacrm",
+      "url": "https://github.com/ArnasDon/wacrm",
+      "desc": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+      "lang": "TypeScript",
+      "stars_today": "357 stars today",
+      "total_stars": "3,732",
+      "forks": "7,546"
+    },
+    {
+      "name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "desc": "Autonomous Hacking Agent for Red Team",
+      "lang": "Python",
+      "stars_today": "73 stars today",
+      "total_stars": "8,093",
+      "forks": "1,633"
+    }
+  ],
+  "blog_md": "# 📡 GitHub 雷达 2026-12-07：Strata 带着 1,170 stars today 颗星杀过来了\n\n> 📅 2026-12-07  |  🔍 共收录 12 个热门项目\n\n警告：以下内容可能导致大量 star 行为、clone 冲动以及「我也能做」的幻觉。请谨慎阅读 ⚠️\n\n---\n\n## 📊 今日统计\n\n主力语言：**Python**: 5 | **TypeScript**: 4 | **C++**: 3\n\n> Python 选手：pip install 一下，问题解决了一半。另一半是版本冲突。\n\n---\n\n## 🔥 热门项目 Top 10\n\n### 1. Niko1221/Strata\n\n**Niko1221/Strata** — Big AI models on any consumer hardware: one-click install for Windows / Linux / ...  1,170 stars today 人今天被这个项目征服。它的存在证明了：好代码不需要 README 写三页。\n\n⭐ 1,170 stars today | 📦 总星 55,042 | 🍴 6,353 | 💻 C++\n[🔗 查看项目](https://github.com/Niko1221/Strata)\n\n### 2. bitcoin/bitcoin\n\n**bitcoin/bitcoin** — C++ 写的，当然好（不是）。Bitcoin Core integration/staging tree...  276 stars today 人表示「先 star 为敬」。\n\n⭐ 276 stars today | 📦 总星 91,895 | 🍴 39,779 | 💻 C++\n[🔗 查看项目](https://github.com/bitcoin/bitcoin)\n\n### 3. andrewyng/openworker\n\n**andrewyng/openworker** 今天拿了 427 stars today 颗星星，比某些人一辈子拿的赞还多 ⭐\n\n⭐ 427 stars today | 📦 总星 21,678 | 🍴 3,196 | 💻 Python\n[🔗 查看项目](https://github.com/andrewyng/openworker)\n\n### 4. jundot/omlx\n\n**jundot/omlx** — LLM inference server with continuous batching & SSD caching for Apple Silicon — ...  306 stars today 人今天被这个项目征服。它的存在证明了：好代码不需要 README 写三页。\n\n⭐ 306 stars today | 📦 总星 24,861 | 🍴 2,469 | 💻 Python\n[🔗 查看项目](https://github.com/jundot/omlx)\n\n### 5. jesdga95/basalt\n\n**jesdga95/basalt** — Local inference engine optimized for NVIDIA Blackwell... 翻译成人话就是：又一个「简单、快速、强大」的东西，而且这次可能是真的。\n\n⭐ 304 stars today | 📦 总星 3,658 | 🍴 690 | 💻 C++\n[🔗 查看项目](https://github.com/jesdga95/basalt)\n\n### 6. Infisical/infisical\n\n**Infisical/infisical** — Infisical is the open-source platform for securing secrets, certificat... 翻译成人话就是：又一个「简单、快速、强大」的东西，而且这次可能是真的。\n\n⭐ 702 stars today | 📦 总星 32,771 | 🍴 2,843 | 💻 TypeScript\n[🔗 查看项目](https://github.com/Infisical/infisical)\n\n### 7. ChromeDevTools/chrome-devtools-mcp\n\n**ChromeDevTools/chrome-devtools-mcp** — Chrome DevTools for coding agents...  听起来像个周末项目，但它已经有 61,523 总星了。周末项目，认真的吗？\n\n⭐ 405 stars today | 📦 总星 61,523 | 🍴 5,148 | 💻 TypeScript\n[🔗 查看项目](https://github.com/ChromeDevTools/chrome-devtools-mcp)\n\n### 8. RinDig/icm-architect\n\n**RinDig/icm-architect** 今天拿了 2,723 stars today 颗星星，比某些人一辈子拿的赞还多 ⭐\n\n⭐ 2,723 stars today | 📦 总星 7,730 | 🍴 699 | 💻 Python\n[🔗 查看项目](https://github.com/RinDig/icm-architect)\n\n### 9. unslothai/unsloth\n\n**unslothai/unsloth** — Local UI to run and train LLMs and diffusion models. Support...  听起来像个周末项目，但它已经有 81,834 总星了。周末项目，认真的吗？\n\n⭐ 476 stars today | 📦 总星 81,834 | 🍴 7,789 | 💻 Python\n[🔗 查看项目](https://github.com/unslothai/unsloth)\n\n### 10. thesysdev/openui\n\n**thesysdev/openui** — 如果你还没 star，那你可能错过了今天的船票。1,056 stars today 人已经上船了。\n\n⭐ 1,056 stars today | 📦 总星 19,802 | 🍴 1,501 | 💻 TypeScript\n[🔗 查看项目](https://github.com/thesysdev/openui)\n\n---\n\n## 🫡 荣誉提名\n\n- **ArnasDon/wacrm** — Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipeline...  ⭐ 357 stars today\n- **BitterSecurity/Decepticon** — Autonomous Hacking Agent for Red Team  ⭐ 73 stars today\n\n---\n\n如果你觉得这些项目不够有趣，不妨自己造一个——然后你就会发现，GitHub Trending 上的项目背后都是无数个不眠之夜。🌙\n\n---\n\n*🤖 本文由自动化脚本生成。幽默感如有冒犯，纯属巧合。数据来源：github.com/trending*",
+  "generated_at": "2026-12-07T08:49:29.530112+00:00"
+}
