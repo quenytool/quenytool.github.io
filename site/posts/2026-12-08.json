@@ -1,0 +1,196 @@
+{
+  "date": "2026-12-08",
+  "repos": [
+    {
+      "name": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "desc": "Chrome DevTools for coding agents",
+      "lang": "TypeScript",
+      "stars_today": "432 stars today",
+      "total_stars": "61,970",
+      "forks": "5,240"
+    },
+    {
+      "name": "helm/helm",
+      "url": "https://github.com/helm/helm",
+      "desc": "The Kubernetes Package Manager",
+      "lang": "Go",
+      "stars_today": "17 stars today",
+      "total_stars": "30,642",
+      "forks": "7,966"
+    },
+    {
+      "name": "RinDig/icm-architect",
+      "url": "https://github.com/RinDig/icm-architect",
+      "desc": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "lang": "Python",
+      "stars_today": "1,293 stars today",
+      "total_stars": "9,538",
+      "forks": "899"
+    },
+    {
+      "name": "ruvnet/ruflo",
+      "url": "https://github.com/ruvnet/ruflo",
+      "desc": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+      "lang": "TypeScript",
+      "stars_today": "135 stars today",
+      "total_stars": "83,166",
+      "forks": "9,816"
+    },
+    {
+      "name": "prettier/prettier",
+      "url": "https://github.com/prettier/prettier",
+      "desc": "Prettier is an opinionated code formatter.",
+      "lang": "JavaScript",
+      "stars_today": "17 stars today",
+      "total_stars": "52,525",
+      "forks": "5,078"
+    },
+    {
+      "name": "fluxcd/flux2",
+      "url": "https://github.com/fluxcd/flux2",
+      "desc": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
+      "lang": "Go",
+      "stars_today": "5 stars today",
+      "total_stars": "8,595",
+      "forks": "841"
+    },
+    {
+      "name": "rohitg00/ai-engineering-from-scratch",
+      "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+      "desc": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+      "lang": "Python",
+      "stars_today": "219 stars today",
+      "total_stars": "82,121",
+      "forks": "14,831"
+    },
+    {
+      "name": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "desc": "The Open Standard for Generative UI",
+      "lang": "TypeScript",
+      "stars_today": "1,306 stars today",
+      "total_stars": "21,137",
+      "forks": "1,668"
+    },
+    {
+      "name": "elastic/elasticsearch",
+      "url": "https://github.com/elastic/elasticsearch",
+      "desc": "Free and Open Source, Distributed, RESTful Search Engine",
+      "lang": "Java",
+      "stars_today": "40 stars today",
+      "total_stars": "78,998",
+      "forks": "26,135"
+    },
+    {
+      "name": "nodejs/node",
+      "url": "https://github.com/nodejs/node",
+      "desc": "Node.js JavaScript runtime ✨🐢🚀✨",
+      "lang": "JavaScript",
+      "stars_today": "79 stars today",
+      "total_stars": "123,671",
+      "forks": "37,964"
+    },
+    {
+      "name": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "desc": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "lang": "Rust",
+      "stars_today": "1,026 stars today",
+      "total_stars": "12,352",
+      "forks": "1,029"
+    },
+    {
+      "name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "desc": "Autonomous Hacking Agent for Red Team",
+      "lang": "Python",
+      "stars_today": "684 stars today",
+      "total_stars": "8,878",
+      "forks": "1,787"
+    },
+    {
+      "name": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "desc": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "lang": "Python",
+      "stars_today": "483 stars today",
+      "total_stars": "82,341",
+      "forks": "7,921"
+    },
+    {
+      "name": "rancher/rancher",
+      "url": "https://github.com/rancher/rancher",
+      "desc": "Complete container management platform",
+      "lang": "Go",
+      "stars_today": "2 stars today",
+      "total_stars": "26,128",
+      "forks": "3,254"
+    },
+    {
+      "name": "goharbor/harbor",
+      "url": "https://github.com/goharbor/harbor",
+      "desc": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
+      "lang": "Go",
+      "stars_today": "22 stars today",
+      "total_stars": "29,882",
+      "forks": "5,467"
+    },
+    {
+      "name": "zeux/meshoptimizer",
+      "url": "https://github.com/zeux/meshoptimizer",
+      "desc": "Mesh optimization library that makes meshes smaller and faster to render",
+      "lang": "C++",
+      "stars_today": "60 stars today",
+      "total_stars": "9,219",
+      "forks": "797"
+    },
+    {
+      "name": "jesdga95/basalt",
+      "url": "https://github.com/jesdga95/basalt",
+      "desc": "Local inference engine optimized for NVIDIA Blackwell",
+      "lang": "C++",
+      "stars_today": "523 stars today",
+      "total_stars": "4,341",
+      "forks": "849"
+    },
+    {
+      "name": "prometheus/prometheus",
+      "url": "https://github.com/prometheus/prometheus",
+      "desc": "The Prometheus monitoring system and time series database.",
+      "lang": "Go",
+      "stars_today": "42 stars today",
+      "total_stars": "68,304",
+      "forks": "11,117"
+    },
+    {
+      "name": "grafana/loki",
+      "url": "https://github.com/grafana/loki",
+      "desc": "Like Prometheus, but for logs.",
+      "lang": "Go",
+      "stars_today": "28 stars today",
+      "total_stars": "29,411",
+      "forks": "4,243"
+    },
+    {
+      "name": "jackwener/OpenCLI",
+      "url": "https://github.com/jackwener/OpenCLI",
+      "desc": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+      "lang": "JavaScript",
+      "stars_today": "124 stars today",
+      "total_stars": "32,514",
+      "forks": "3,260"
+    },
+    {
+      "name": "andrewyng/openworker",
+      "url": "https://github.com/andrewyng/openworker",
+      "desc": "",
+      "lang": "Python",
+      "stars_today": "720 stars today",
+      "total_stars": "21,994",
+      "forks": "3,263"
+    }
+  ],
+  "blog_md": "# 🌍 GitHub 今日战报：谁在提交代码，谁在制造 issue\n\n> 📅 2026-12-08  |  🔍 共收录 21 个热门项目\n\n警告：以下内容可能导致大量 star 行为、clone 冲动以及「我也能做」的幻觉。请谨慎阅读 ⚠️\n\n---\n\n## 📊 今日统计\n\n主力语言：**Go**: 6 | **Python**: 5 | **TypeScript**: 3 | **JavaScript**: 3 | **C++**: 2\n\n> Go 语言项目上榜。简洁、并发、没有泛型——等等，现在有了。\n\n---\n\n## 🔥 热门项目 Top 10\n\n### 1. ChromeDevTools/chrome-devtools-mcp\n\n**ChromeDevTools/chrome-devtools-mcp** — 用 TypeScript 写就。今天获得了 432 stars today 颗星，证明 TypeScript 还活着且活得挺好。\n\n⭐ 432 stars today | 📦 总星 61,970 | 🍴 5,240 | 💻 TypeScript\n[🔗 查看项目](https://github.com/ChromeDevTools/chrome-devtools-mcp)\n\n### 2. helm/helm\n\n**helm/helm** — Go 写的，当然好（不是）。The Kubernetes Package Manager...  17 stars today 人表示「先 star 为敬」。\n\n⭐ 17 stars today | 📦 总星 30,642 | 🍴 7,966 | 💻 Go\n[🔗 查看项目](https://github.com/helm/helm)\n\n### 3. RinDig/icm-architect\n\n**RinDig/icm-architect** — Python 写的，当然好（不是）。Agent skill: design any process, idea, or problem into an IC...  1,293 stars today 人表示「先 star 为敬」。\n\n⭐ 1,293 stars today | 📦 总星 9,538 | 🍴 899 | 💻 Python\n[🔗 查看项目](https://github.com/RinDig/icm-architect)\n\n### 4. ruvnet/ruflo\n\n**ruvnet/ruflo** — 🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate...  135 stars today 人今天被这个项目征服。它的存在证明了：好代码不需要 README 写三页。\n\n⭐ 135 stars today | 📦 总星 83,166 | 🍴 9,816 | 💻 TypeScript\n[🔗 查看项目](https://github.com/ruvnet/ruflo)\n\n### 5. prettier/prettier\n\n**prettier/prettier** — 用 JavaScript 写就。今天获得了 17 stars today 颗星，证明 JavaScript 还活着且活得挺好。\n\n⭐ 17 stars today | 📦 总星 52,525 | 🍴 5,078 | 💻 JavaScript\n[🔗 查看项目](https://github.com/prettier/prettier)\n\n### 6. fluxcd/flux2\n\n**fluxcd/flux2** 今天拿了 5 stars today 颗星星，比某些人一辈子拿的赞还多 ⭐\n\n⭐ 5 stars today | 📦 总星 8,595 | 🍴 841 | 💻 Go\n[🔗 查看项目](https://github.com/fluxcd/flux2)\n\n### 7. rohitg00/ai-engineering-from-scratch\n\n**rohitg00/ai-engineering-from-scratch** — Learn AI Engineering! Learn it. Build it. Ship it for others.... 翻译成人话就是：又一个「简单、快速、强大」的东西，而且这次可能是真的。\n\n⭐ 219 stars today | 📦 总星 82,121 | 🍴 14,831 | 💻 Python\n[🔗 查看项目](https://github.com/rohitg00/ai-engineering-from-scratch)\n\n### 8. thesysdev/openui\n\n**thesysdev/openui** — TypeScript 写的，当然好（不是）。The Open Standard for Generative UI...  1,306 stars today 人表示「先 star 为敬」。\n\n⭐ 1,306 stars today | 📦 总星 21,137 | 🍴 1,668 | 💻 TypeScript\n[🔗 查看项目](https://github.com/thesysdev/openui)\n\n### 9. elastic/elasticsearch\n\n**elastic/elasticsearch** — 用 Java 写就。今天获得了 40 stars today 颗星，证明 Java 还活着且活得挺好。\n\n⭐ 40 stars today | 📦 总星 78,998 | 🍴 26,135 | 💻 Java\n[🔗 查看项目](https://github.com/elastic/elasticsearch)\n\n### 10. nodejs/node\n\n**nodejs/node** — Node.js JavaScript runtime ✨🐢🚀✨...  听起来像个周末项目，但它已经有 123,671 总星了。周末项目，认真的吗？\n\n⭐ 79 stars today | 📦 总星 123,671 | 🍴 37,964 | 💻 JavaScript\n[🔗 查看项目](https://github.com/nodejs/node)\n\n---\n\n## 🫡 荣誉提名\n\n- **magnitudedev/magnitude** — Open source inference engine that spreads models across your GPU, RAM, and SSD s...  ⭐ 1,026 stars today\n- **BitterSecurity/Decepticon** — Autonomous Hacking Agent for Red Team  ⭐ 684 stars today\n- **unslothai/unsloth** — Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, ...  ⭐ 483 stars today\n- **rancher/rancher** — Complete container management platform  ⭐ 2 stars today\n- **goharbor/harbor** — Harbor is a CNCF graduated open-source container registry to manage container im...  ⭐ 22 stars today\n\n---\n\n今天的播报就到这里。记得多喝水，少熬夜，代码跑得过初一跑不过十五。明天见 👋\n\n---\n\n*🤖 本文由自动化脚本生成。幽默感如有冒犯，纯属巧合。数据来源：github.com/trending*",
+  "generated_at": "2026-12-08T11:10:48.075421+00:00"
+}
