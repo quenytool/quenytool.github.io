@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-10",
+  "repos": [
+    {
+      "name": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "desc": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "lang": "Python",
+      "stars_today": "845 stars today",
+      "total_stars": "21,293",
+      "forks": "1,991"
+    },
+    {
+      "name": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "desc": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "lang": "Rust",
+      "stars_today": "1,750 stars today",
+      "total_stars": "15,879",
+      "forks": "1,311"
+    },
+    {
+      "name": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "lang": "JavaScript",
+      "stars_today": "438 stars today",
+      "total_stars": "35,715",
+      "forks": "2,448"
+    },
+    {
+      "name": "forcedotcom/sf-skills",
+      "url": "https://github.com/forcedotcom/sf-skills",
+      "desc": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+      "lang": "Python",
+      "stars_today": "4 stars today",
+      "total_stars": "1,269",
+      "forks": "425"
+    },
+    {
+      "name": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "desc": "The agent that grows with you",
+      "lang": "Python",
+      "stars_today": "376 stars today",
+      "total_stars": "269,967",
+      "forks": "61,643"
+    },
+    {
+      "name": "hindsightai/hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "desc": "Hindsight: Agent Memory That Learns",
+      "lang": "Python",
+      "stars_today": "2,236 stars today",
+      "total_stars": "69,244",
+      "forks": "8,345"
+    },
+    {
+      "name": "XiaomingX/ai-money-maker-handbook",
+      "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+      "desc": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+      "lang": "CSS",
+      "stars_today": "1,193 stars today",
+      "total_stars": "10,653",
+      "forks": "966"
+    },
+    {
+      "name": "zed-industries/gpui",
+      "url": "https://github.com/zed-industries/gpui",
+      "desc": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "lang": "Rust",
+      "stars_today": "918 stars today",
+      "total_stars": "4,179",
+      "forks": "102"
+    },
+    {
+      "name": "koala73/worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor",
+      "desc": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "lang": "TypeScript",
+      "stars_today": "104 stars today",
+      "total_stars": "92,074",
+      "forks": "14,418"
+    },
+    {
+      "name": "MiniMax-AI/minimax-code",
+      "url": "https://github.com/MiniMax-AI/minimax-code",
+      "desc": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+      "lang": "TypeScript",
+      "stars_today": "200 stars today",
+      "total_stars": "2,847",
+      "forks": "355"
+    },
+    {
+      "name": "elastic/elasticsearch",
+      "url": "https://github.com/elastic/elasticsearch",
+      "desc": "Free and Open Source, Distributed, RESTful Search Engine",
+      "lang": "Java",
+      "stars_today": "233 stars today",
+      "total_stars": "79,356",
+      "forks": "26,192"
+    },
+    {
+      "name": "PurpleDoubleD/locally-uncensored",
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "desc": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+      "lang": "TypeScript",
+      "stars_today": "1,094 stars today",
+      "total_stars": "6,947",
+      "forks": "996"
+    }
+  ],
+  "blog_md": "# 🌍 GitHub 今日战报：谁在提交代码，谁在制造 issue\n\n> 📅 2026-12-10  |  🔍 共收录 12 个热门项目\n\n又到了一天一度的「看看别人在卷什么」环节。准备好你的 star 键，Let's go 🚀\n\n---\n\n## 📊 今日统计\n\n主力语言：**Python**: 4 | **TypeScript**: 3 | **Rust**: 2 | **JavaScript**: 1 | **CSS**: 1\n\n> Python 再次上榜。简单、优雅，唯一的问题是缩进错了会爆炸 🐍\n\n---\n\n## 🔥 热门项目 Top 10\n\n### 1. langbot-app/LangBot\n\n**langbot-app/LangBot** — 如果你还没 star，那你可能错过了今天的船票。845 stars today 人已经上船了。\n\n⭐ 845 stars today | 📦 总星 21,293 | 🍴 1,991 | 💻 Python\n[🔗 查看项目](https://github.com/langbot-app/LangBot)\n\n### 2. magnitudedev/magnitude\n\n**magnitudedev/magnitude** — 用 Rust 写就。今天获得了 1,750 stars today 颗星，证明 Rust 还活着且活得挺好。\n\n⭐ 1,750 stars today | 📦 总星 15,879 | 🍴 1,311 | 💻 Rust\n[🔗 查看项目](https://github.com/magnitudedev/magnitude)\n\n### 3. mksglu/context-mode\n\n**mksglu/context-mode** — Free, local plugin that keeps tool output out of your coding agent's c... 翻译成人话就是：又一个「简单、快速、强大」的东西，而且这次可能是真的。\n\n⭐ 438 stars today | 📦 总星 35,715 | 🍴 2,448 | 💻 JavaScript\n[🔗 查看项目](https://github.com/mksglu/context-mode)\n\n### 4. forcedotcom/sf-skills\n\n**forcedotcom/sf-skills** — Salesforce's curated collection of agent skills for building...  听起来像个周末项目，但它已经有 1,269 总星了。周末项目，认真的吗？\n\n⭐ 4 stars today | 📦 总星 1,269 | 🍴 425 | 💻 Python\n[🔗 查看项目](https://github.com/forcedotcom/sf-skills)\n\n### 5. NousResearch/hermes-agent\n\n**NousResearch/hermes-agent** — The agent that grows with you...  听起来像个周末项目，但它已经有 269,967 总星了。周末项目，认真的吗？\n\n⭐ 376 stars today | 📦 总星 269,967 | 🍴 61,643 | 💻 Python\n[🔗 查看项目](https://github.com/NousResearch/hermes-agent)\n\n### 6. hindsightai/hindsight\n\n**hindsightai/hindsight** — 如果你还没 star，那你可能错过了今天的船票。2,236 stars today 人已经上船了。\n\n⭐ 2,236 stars today | 📦 总星 69,244 | 🍴 8,345 | 💻 Python\n[🔗 查看项目](https://github.com/hindsightai/hindsight)\n\n### 7. XiaomingX/ai-money-maker-handbook\n\n**XiaomingX/ai-money-maker-handbook** — 用 CSS 写就。今天获得了 1,193 stars today 颗星，证明 CSS 还活着且活得挺好。\n\n⭐ 1,193 stars today | 📦 总星 10,653 | 🍴 966 | 💻 CSS\n[🔗 查看项目](https://github.com/XiaomingX/ai-money-maker-handbook)\n\n### 8. zed-industries/gpui\n\n**zed-industries/gpui** — 用 Rust 写就。今天获得了 918 stars today 颗星，证明 Rust 还活着且活得挺好。\n\n⭐ 918 stars today | 📦 总星 4,179 | 🍴 102 | 💻 Rust\n[🔗 查看项目](https://github.com/zed-industries/gpui)\n\n### 9. koala73/worldmonitor\n\n**koala73/worldmonitor** — Open-source real-time global intelligence dashboard, REST API, and MCP server — ...  104 stars today 人今天被这个项目征服。它的存在证明了：好代码不需要 README 写三页。\n\n⭐ 104 stars today | 📦 总星 92,074 | 🍴 14,418 | 💻 TypeScript\n[🔗 查看项目](https://github.com/koala73/worldmonitor)\n\n### 10. MiniMax-AI/minimax-code\n\n**MiniMax-AI/minimax-code** — TypeScript 写的，当然好（不是）。MiniMax Code: Delivering Intelligence Under Cost and Attenti...  200 stars today 人表示「先 star 为敬」。\n\n⭐ 200 stars today | 📦 总星 2,847 | 🍴 355 | 💻 TypeScript\n[🔗 查看项目](https://github.com/MiniMax-AI/minimax-code)\n\n---\n\n## 🫡 荣誉提名\n\n- **elastic/elasticsearch** — Free and Open Source, Distributed, RESTful Search Engine  ⭐ 233 stars today\n- **PurpleDoubleD/locally-uncensored** — The all-in-one local AI studio for your desktop: chat, image and video generatio...  ⭐ 1,094 stars today\n\n---\n\n以上就是今天的 GitHub 热搜。去 star 吧，反正你的 repo 列表已经 3000+ 了，不在乎多几个。\n\n---\n\n*🤖 本文由自动化脚本生成。幽默感如有冒犯，纯属巧合。数据来源：github.com/trending*",
+  "generated_at": "2026-12-10T14:46:43.786376+00:00"
+}
