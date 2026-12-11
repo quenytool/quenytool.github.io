@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-11",
+  "repos": [
+    {
+      "name": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "lang": "JavaScript",
+      "stars_today": "469 stars today",
+      "total_stars": "36,340",
+      "forks": "2,469"
+    },
+    {
+      "name": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "desc": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "lang": "JavaScript",
+      "stars_today": "453 stars today",
+      "total_stars": "84,701",
+      "forks": "5,827"
+    },
+    {
+      "name": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "desc": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "lang": "Python",
+      "stars_today": "1,555 stars today",
+      "total_stars": "22,764",
+      "forks": "2,177"
+    },
+    {
+      "name": "koala73/worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor",
+      "desc": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "lang": "TypeScript",
+      "stars_today": "673 stars today",
+      "total_stars": "92,741",
+      "forks": "14,550"
+    },
+    {
+      "name": "KKKKhazix/khazix-skills",
+      "url": "https://github.com/KKKKhazix/khazix-skills",
+      "desc": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+      "lang": "Python",
+      "stars_today": "175 stars today",
+      "total_stars": "23,375",
+      "forks": "2,459"
+    },
+    {
+      "name": "hindsightai/hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "desc": "Hindsight: Agent Memory That Learns",
+      "lang": "Python",
+      "stars_today": "1,288 stars today",
+      "total_stars": "70,477",
+      "forks": "8,633"
+    },
+    {
+      "name": "forcedotcom/sf-skills",
+      "url": "https://github.com/forcedotcom/sf-skills",
+      "desc": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+      "lang": "Python",
+      "stars_today": "213 stars today",
+      "total_stars": "1,454",
+      "forks": "513"
+    },
+    {
+      "name": "MiniMax-AI/minimax-code",
+      "url": "https://github.com/MiniMax-AI/minimax-code",
+      "desc": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+      "lang": "TypeScript",
+      "stars_today": "413 stars today",
+      "total_stars": "3,248",
+      "forks": "465"
+    },
+    {
+      "name": "MervinPraison/PraisonAI",
+      "url": "https://github.com/MervinPraison/PraisonAI",
+      "desc": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+      "lang": "Python",
+      "stars_today": "24 stars today",
+      "total_stars": "9,974",
+      "forks": "1,723"
+    },
+    {
+      "name": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "lang": "JavaScript",
+      "stars_today": "645 stars today",
+      "total_stars": "209,026",
+      "forks": "12,171"
+    },
+    {
+      "name": "weave-os/router",
+      "url": "https://github.com/weave-os/router",
+      "desc": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+      "lang": "Go",
+      "stars_today": "65 stars today",
+      "total_stars": "5,903",
+      "forks": "301"
+    },
+    {
+      "name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "desc": "",
+      "lang": "Lua",
+      "stars_today": "12 stars today",
+      "total_stars": "2,055",
+      "forks": "587"
+    },
+    {
+      "name": "XiaomingX/ai-money-maker-handbook",
+      "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+      "desc": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+      "lang": "CSS",
+      "stars_today": "1,312 stars today",
+      "total_stars": "11,929",
+      "forks": "1,102"
+    },
+    {
+      "name": "zed-industries/gpui",
+      "url": "https://github.com/zed-industries/gpui",
+      "desc": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "lang": "Rust",
+      "stars_today": "1,078 stars today",
+      "total_stars": "5,188",
+      "forks": "223"
+    },
+    {
+      "name": "xtool-org/xtool",
+      "url": "https://github.com/xtool-org/xtool",
+      "desc": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
+      "lang": "Swift",
+      "stars_today": "531 stars today",
+      "total_stars": "17,270",
+      "forks": "1,152"
+    }
+  ],
+  "blog_md": "# 🍿 程序员今日吃瓜：context-mode 爆火，JavaScript 又双叒叕赢了\n\n> 📅 2026-12-11  |  🔍 共收录 15 个热门项目\n\n各位摸鱼选手请注意，今日 GitHub Trending 已更新。老板不在的时候看看正好 👀\n\n---\n\n## 📊 今日统计\n\n主力语言：**Python**: 5 | **JavaScript**: 3 | **TypeScript**: 2 | **Go**: 1 | **Lua**: 1\n\n> Python 选手：pip install 一下，问题解决了一半。另一半是版本冲突。\n\n---\n\n## 🔥 热门项目 Top 10\n\n### 1. mksglu/context-mode\n\n**mksglu/context-mode** — Free, local plugin that keeps tool output out of your coding...  听起来像个周末项目，但它已经有 36,340 总星了。周末项目，认真的吗？\n\n⭐ 469 stars today | 📦 总星 36,340 | 🍴 2,469 | 💻 JavaScript\n[🔗 查看项目](https://github.com/mksglu/context-mode)\n\n### 2. cloudflare/security-audit-skill\n\n**cloudflare/security-audit-skill** — JavaScript 写的，当然好（不是）。A coding-agent skill for multi-phase security audits with in...  453 stars today 人表示「先 star 为敬」。\n\n⭐ 453 stars today | 📦 总星 84,701 | 🍴 5,827 | 💻 JavaScript\n[🔗 查看项目](https://github.com/cloudflare/security-audit-skill)\n\n### 3. langbot-app/LangBot\n\n**langbot-app/LangBot** — AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、A...  听起来像个周末项目，但它已经有 22,764 总星了。周末项目，认真的吗？\n\n⭐ 1,555 stars today | 📦 总星 22,764 | 🍴 2,177 | 💻 Python\n[🔗 查看项目](https://github.com/langbot-app/LangBot)\n\n### 4. koala73/worldmonitor\n\n**koala73/worldmonitor** — Open-source real-time global intelligence dashboard, REST API, and MCP... 翻译成人话就是：又一个「简单、快速、强大」的东西，而且这次可能是真的。\n\n⭐ 673 stars today | 📦 总星 92,741 | 🍴 14,550 | 💻 TypeScript\n[🔗 查看项目](https://github.com/koala73/worldmonitor)\n\n### 5. KKKKhazix/khazix-skills\n\n**KKKKhazix/khazix-skills** — 用 Python 写就。今天获得了 175 stars today 颗星，证明 Python 还活着且活得挺好。\n\n⭐ 175 stars today | 📦 总星 23,375 | 🍴 2,459 | 💻 Python\n[🔗 查看项目](https://github.com/KKKKhazix/khazix-skills)\n\n### 6. hindsightai/hindsight\n\n**hindsightai/hindsight** — 如果你还没 star，那你可能错过了今天的船票。1,288 stars today 人已经上船了。\n\n⭐ 1,288 stars today | 📦 总星 70,477 | 🍴 8,633 | 💻 Python\n[🔗 查看项目](https://github.com/hindsightai/hindsight)\n\n### 7. forcedotcom/sf-skills\n\n**forcedotcom/sf-skills** — Salesforce's curated collection of agent skills for building applications. Optim...  213 stars today 人今天被这个项目征服。它的存在证明了：好代码不需要 README 写三页。\n\n⭐ 213 stars today | 📦 总星 1,454 | 🍴 513 | 💻 Python\n[🔗 查看项目](https://github.com/forcedotcom/sf-skills)\n\n### 8. MiniMax-AI/minimax-code\n\n**MiniMax-AI/minimax-code** — MiniMax Code: Delivering Intelligence Under Cost and Attenti...  听起来像个周末项目，但它已经有 3,248 总星了。周末项目，认真的吗？\n\n⭐ 413 stars today | 📦 总星 3,248 | 🍴 465 | 💻 TypeScript\n[🔗 查看项目](https://github.com/MiniMax-AI/minimax-code)\n\n### 9. MervinPraison/PraisonAI\n\n**MervinPraison/PraisonAI** — Private AI agents for highly regulated teams, and for anyone who wants AI on the...  24 stars today 人今天被这个项目征服。它的存在证明了：好代码不需要 README 写三页。\n\n⭐ 24 stars today | 📦 总星 9,974 | 🍴 1,723 | 💻 Python\n[🔗 查看项目](https://github.com/MervinPraison/PraisonAI)\n\n### 10. DietrichGebert/ponytail\n\n**DietrichGebert/ponytail** — Makes your AI agent think like the laziest senior dev in the room. The... 翻译成人话就是：又一个「简单、快速、强大」的东西，而且这次可能是真的。\n\n⭐ 645 stars today | 📦 总星 209,026 | 🍴 12,171 | 💻 JavaScript\n[🔗 查看项目](https://github.com/DietrichGebert/ponytail)\n\n---\n\n## 🫡 荣誉提名\n\n- **weave-os/router** — Model router for agentic systems. Routes every prompt to the right model in <50m...  ⭐ 65 stars today\n- **PathOfBuildingCommunity/PathOfBuilding-PoE2** —   ⭐ 12 stars today\n- **XiaomingX/ai-money-maker-handbook** — ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Si...  ⭐ 1,312 stars today\n- **zed-industries/gpui** — A GPU-accelerated, open-source UI framework for Rust that combines immediate and...  ⭐ 1,078 stars today\n- **xtool-org/xtool** — Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linu...  ⭐ 531 stars today\n\n---\n\n今天的播报就到这里。记得多喝水，少熬夜，代码跑得过初一跑不过十五。明天见 👋\n\n---\n\n*🤖 本文由自动化脚本生成。幽默感如有冒犯，纯属巧合。数据来源：github.com/trending*",
+  "generated_at": "2026-12-11T15:38:13.121337+00:00"
+}
