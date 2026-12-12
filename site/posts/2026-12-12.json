@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-12",
+  "repos": [
+    {
+      "name": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "lang": "JavaScript",
+      "stars_today": "1,273 stars today",
+      "total_stars": "37,517",
+      "forks": "2,518"
+    },
+    {
+      "name": "zed-industries/gpui",
+      "url": "https://github.com/zed-industries/gpui",
+      "desc": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "lang": "Rust",
+      "stars_today": "648 stars today",
+      "total_stars": "5,767",
+      "forks": "344"
+    },
+    {
+      "name": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "desc": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "lang": "Python",
+      "stars_today": "926 stars today",
+      "total_stars": "23,638",
+      "forks": "2,318"
+    },
+    {
+      "name": "BaaRai/ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "desc": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "lang": "Go",
+      "stars_today": "1,501 stars today",
+      "total_stars": "38,704",
+      "forks": "14,006"
+    },
+    {
+      "name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "desc": "",
+      "lang": "Lua",
+      "stars_today": "108 stars today",
+      "total_stars": "2,153",
+      "forks": "678"
+    },
+    {
+      "name": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "desc": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "lang": "JavaScript",
+      "stars_today": "1,418 stars today",
+      "total_stars": "85,940",
+      "forks": "5,997"
+    },
+    {
+      "name": "koala73/worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor",
+      "desc": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "lang": "TypeScript",
+      "stars_today": "608 stars today",
+      "total_stars": "93,289",
+      "forks": "14,658"
+    },
+    {
+      "name": "CopilotKit/OpenBot",
+      "url": "https://github.com/CopilotKit/OpenBot",
+      "desc": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
+      "lang": "TypeScript",
+      "stars_today": "223 stars today",
+      "total_stars": "15,367",
+      "forks": "1,991"
+    },
+    {
+      "name": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "desc": "The agent that grows with you",
+      "lang": "Python",
+      "stars_today": "336 stars today",
+      "total_stars": "270,913",
+      "forks": "61,939"
+    },
+    {
+      "name": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "lang": "JavaScript",
+      "stars_today": "1,110 stars today",
+      "total_stars": "210,115",
+      "forks": "12,347"
+    },
+    {
+      "name": "weave-os/router",
+      "url": "https://github.com/weave-os/router",
+      "desc": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+      "lang": "Go",
+      "stars_today": "293 stars today",
+      "total_stars": "6,180",
+      "forks": "315"
+    },
+    {
+      "name": "twobirdsfly/Hentai-Park",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "desc": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "lang": "TypeScript",
+      "stars_today": "1,638 stars today",
+      "total_stars": "9,318",
+      "forks": "975"
+    }
+  ],
+  "blog_md": "# 🍿 程序员今日吃瓜：context-mode 爆火，JavaScript 又双叒叕赢了\n\n> 📅 2026-12-12  |  🔍 共收录 12 个热门项目\n\n起床上班第一件事：打开电脑。第二件事：打开 GitHub Trending 看看又有多少大牛做出了你一年前的 TODO 项目 😭\n\n---\n\n## 📊 今日统计\n\n主力语言：**JavaScript**: 3 | **TypeScript**: 3 | **Python**: 2 | **Go**: 2 | **Rust**: 1\n\n> JavaScript 项目今天也上榜了。`npm install` 之后你的 node_modules 又多了 800 个依赖。\n\n---\n\n## 🔥 热门项目 Top 10\n\n### 1. mksglu/context-mode\n\n**mksglu/context-mode** — Free, local plugin that keeps tool output out of your coding...  听起来像个周末项目，但它已经有 37,517 总星了。周末项目，认真的吗？\n\n⭐ 1,273 stars today | 📦 总星 37,517 | 🍴 2,518 | 💻 JavaScript\n[🔗 查看项目](https://github.com/mksglu/context-mode)\n\n### 2. zed-industries/gpui\n\n**zed-industries/gpui** — A GPU-accelerated, open-source UI framework for Rust that combines imm... 翻译成人话就是：又一个「简单、快速、强大」的东西，而且这次可能是真的。\n\n⭐ 648 stars today | 📦 总星 5,767 | 🍴 344 | 💻 Rust\n[🔗 查看项目](https://github.com/zed-industries/gpui)\n\n### 3. langbot-app/LangBot\n\n**langbot-app/LangBot** — 用 Python 写就。今天获得了 926 stars today 颗星，证明 Python 还活着且活得挺好。\n\n⭐ 926 stars today | 📦 总星 23,638 | 🍴 2,318 | 💻 Python\n[🔗 查看项目](https://github.com/langbot-app/LangBot)\n\n### 4. BaaRai/ARTEX\n\n**BaaRai/ARTEX** — ARTEX: AI autonomous penetration testing system. Self-hosted, model-ag... 翻译成人话就是：又一个「简单、快速、强大」的东西，而且这次可能是真的。\n\n⭐ 1,501 stars today | 📦 总星 38,704 | 🍴 14,006 | 💻 Go\n[🔗 查看项目](https://github.com/BaaRai/ARTEX)\n\n### 5. PathOfBuildingCommunity/PathOfBuilding-PoE2\n\n**PathOfBuildingCommunity/PathOfBuilding-PoE2** — 如果你还没 star，那你可能错过了今天的船票。108 stars today 人已经上船了。\n\n⭐ 108 stars today | 📦 总星 2,153 | 🍴 678 | 💻 Lua\n[🔗 查看项目](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2)\n\n### 6. cloudflare/security-audit-skill\n\n**cloudflare/security-audit-skill** — 如果你还没 star，那你可能错过了今天的船票。1,418 stars today 人已经上船了。\n\n⭐ 1,418 stars today | 📦 总星 85,940 | 🍴 5,997 | 💻 JavaScript\n[🔗 查看项目](https://github.com/cloudflare/security-audit-skill)\n\n### 7. koala73/worldmonitor\n\n**koala73/worldmonitor** 今天拿了 608 stars today 颗星星，比某些人一辈子拿的赞还多 ⭐\n\n⭐ 608 stars today | 📦 总星 93,289 | 🍴 14,658 | 💻 TypeScript\n[🔗 查看项目](https://github.com/koala73/worldmonitor)\n\n### 8. CopilotKit/OpenBot\n\n**CopilotKit/OpenBot** — The open, self-hostable alternative to closed AI bots. Production-ready, fully c...  223 stars today 人今天被这个项目征服。它的存在证明了：好代码不需要 README 写三页。\n\n⭐ 223 stars today | 📦 总星 15,367 | 🍴 1,991 | 💻 TypeScript\n[🔗 查看项目](https://github.com/CopilotKit/OpenBot)\n\n### 9. NousResearch/hermes-agent\n\n**NousResearch/hermes-agent** — Python 写的，当然好（不是）。The agent that grows with you...  336 stars today 人表示「先 star 为敬」。\n\n⭐ 336 stars today | 📦 总星 270,913 | 🍴 61,939 | 💻 Python\n[🔗 查看项目](https://github.com/NousResearch/hermes-agent)\n\n### 10. DietrichGebert/ponytail\n\n**DietrichGebert/ponytail** — 用 JavaScript 写就。今天获得了 1,110 stars today 颗星，证明 JavaScript 还活着且活得挺好。\n\n⭐ 1,110 stars today | 📦 总星 210,115 | 🍴 12,347 | 💻 JavaScript\n[🔗 查看项目](https://github.com/DietrichGebert/ponytail)\n\n---\n\n## 🫡 荣誉提名\n\n- **weave-os/router** — Model router for agentic systems. Routes every prompt to the right model in <50m...  ⭐ 293 stars today\n- **twobirdsfly/Hentai-Park** — 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform ad...  ⭐ 1,638 stars today\n\n---\n\n散会！今天又有 N 个新项目加入了你的「迟早会看」收藏夹。我懂的。\n\n---\n\n*🤖 本文由自动化脚本生成。幽默感如有冒犯，纯属巧合。数据来源：github.com/trending*",
+  "generated_at": "2026-12-12T15:00:47.782273+00:00"
+}
