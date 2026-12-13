@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-13",
+  "repos": [
+    {
+      "name": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "lang": "JavaScript",
+      "stars_today": "1,067 stars today",
+      "total_stars": "38,497",
+      "forks": "2,751"
+    },
+    {
+      "name": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "lang": "JavaScript",
+      "stars_today": "1,323 stars today",
+      "total_stars": "211,341",
+      "forks": "12,642"
+    },
+    {
+      "name": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "desc": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "lang": "JavaScript",
+      "stars_today": "835 stars today",
+      "total_stars": "86,691",
+      "forks": "6,273"
+    },
+    {
+      "name": "twobirdsfly/Hentai-Park",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "desc": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "lang": "TypeScript",
+      "stars_today": "1,651 stars today",
+      "total_stars": "10,875",
+      "forks": "1,354"
+    },
+    {
+      "name": "koala73/worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor",
+      "desc": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "lang": "TypeScript",
+      "stars_today": "606 stars today",
+      "total_stars": "93,847",
+      "forks": "14,847"
+    },
+    {
+      "name": "KeygraphHQ/shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "desc": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "lang": "TypeScript",
+      "stars_today": "78 stars today",
+      "total_stars": "53,148",
+      "forks": "6,315"
+    },
+    {
+      "name": "AlexsJones/llmfit",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "desc": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "lang": "Rust",
+      "stars_today": "193 stars today",
+      "total_stars": "40,015",
+      "forks": "2,661"
+    },
+    {
+      "name": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "desc": "The agent that grows with you",
+      "lang": "Python",
+      "stars_today": "579 stars today",
+      "total_stars": "271,415",
+      "forks": "62,276"
+    },
+    {
+      "name": "shiyu-coder/Kronos",
+      "url": "https://github.com/shiyu-coder/Kronos",
+      "desc": "Kronos: A Foundation Model for the Language of Financial Markets",
+      "lang": "Python",
+      "stars_today": "65 stars today",
+      "total_stars": "48,911",
+      "forks": "8,110"
+    },
+    {
+      "name": "MervinPraison/PraisonAI",
+      "url": "https://github.com/MervinPraison/PraisonAI",
+      "desc": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+      "lang": "Python",
+      "stars_today": "27 stars today",
+      "total_stars": "10,173",
+      "forks": "1,805"
+    },
+    {
+      "name": "antoniaci/blackbird",
+      "url": "https://github.com/antoniaci/blackbird",
+      "desc": "An OSINT tool to search for accounts by username and email in social networks.",
+      "lang": "Python",
+      "stars_today": "61 stars today",
+      "total_stars": "10,599",
+      "forks": "1,581"
+    },
+    {
+      "name": "abhinavxd/libredesk",
+      "url": "https://github.com/abhinavxd/libredesk",
+      "desc": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "lang": "Go",
+      "stars_today": "169 stars today",
+      "total_stars": "3,870",
+      "forks": "441"
+    }
+  ],
+  "blog_md": "# 🐼 GitHub 趋势速递 2026-12-13：12 个项目今天值得你 star\n\n> 📅 2026-12-13  |  🔍 共收录 12 个热门项目\n\n每天打开 GitHub Trending 的瞬间，就像拆盲盒——你不知道会看到一个改变世界的项目，还是又一个「用 Rust 重写一切」的尝试。今日拆盒结果如下：\n\n---\n\n## 📊 今日统计\n\n主力语言：**Python**: 4 | **JavaScript**: 3 | **TypeScript**: 3 | **Rust**: 1 | **Go**: 1\n\n> Python 选手：pip install 一下，问题解决了一半。另一半是版本冲突。\n\n---\n\n## 🔥 热门项目 Top 10\n\n### 1. mksglu/context-mode\n\n**mksglu/context-mode** — 用 JavaScript 写就。今天获得了 1,067 stars today 颗星，证明 JavaScript 还活着且活得挺好。\n\n⭐ 1,067 stars today | 📦 总星 38,497 | 🍴 2,751 | 💻 JavaScript\n[🔗 查看项目](https://github.com/mksglu/context-mode)\n\n### 2. DietrichGebert/ponytail\n\n**DietrichGebert/ponytail** — JavaScript 写的，当然好（不是）。Makes your AI agent think like the laziest senior dev in the...  1,323 stars today 人表示「先 star 为敬」。\n\n⭐ 1,323 stars today | 📦 总星 211,341 | 🍴 12,642 | 💻 JavaScript\n[🔗 查看项目](https://github.com/DietrichGebert/ponytail)\n\n### 3. cloudflare/security-audit-skill\n\n**cloudflare/security-audit-skill** — A coding-agent skill for multi-phase security audits with in...  听起来像个周末项目，但它已经有 86,691 总星了。周末项目，认真的吗？\n\n⭐ 835 stars today | 📦 总星 86,691 | 🍴 6,273 | 💻 JavaScript\n[🔗 查看项目](https://github.com/cloudflare/security-audit-skill)\n\n### 4. twobirdsfly/Hentai-Park\n\n**twobirdsfly/Hentai-Park** — 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform ad...  1,651 stars today 人今天被这个项目征服。它的存在证明了：好代码不需要 README 写三页。\n\n⭐ 1,651 stars today | 📦 总星 10,875 | 🍴 1,354 | 💻 TypeScript\n[🔗 查看项目](https://github.com/twobirdsfly/Hentai-Park)\n\n### 5. koala73/worldmonitor\n\n**koala73/worldmonitor** — 用 TypeScript 写就。今天获得了 606 stars today 颗星，证明 TypeScript 还活着且活得挺好。\n\n⭐ 606 stars today | 📦 总星 93,847 | 🍴 14,847 | 💻 TypeScript\n[🔗 查看项目](https://github.com/koala73/worldmonitor)\n\n### 6. KeygraphHQ/shannon\n\n**KeygraphHQ/shannon** — TypeScript 写的，当然好（不是）。Shannon is an AI pentester for web applications and APIs. It...  78 stars today 人表示「先 star 为敬」。\n\n⭐ 78 stars today | 📦 总星 53,148 | 🍴 6,315 | 💻 TypeScript\n[🔗 查看项目](https://github.com/KeygraphHQ/shannon)\n\n### 7. AlexsJones/llmfit\n\n**AlexsJones/llmfit** — Hundreds of models & providers. One command to find what runs on your hardware....  193 stars today 人今天被这个项目征服。它的存在证明了：好代码不需要 README 写三页。\n\n⭐ 193 stars today | 📦 总星 40,015 | 🍴 2,661 | 💻 Rust\n[🔗 查看项目](https://github.com/AlexsJones/llmfit)\n\n### 8. NousResearch/hermes-agent\n\n**NousResearch/hermes-agent** — 用 Python 写就。今天获得了 579 stars today 颗星，证明 Python 还活着且活得挺好。\n\n⭐ 579 stars today | 📦 总星 271,415 | 🍴 62,276 | 💻 Python\n[🔗 查看项目](https://github.com/NousResearch/hermes-agent)\n\n### 9. shiyu-coder/Kronos\n\n**shiyu-coder/Kronos** 今天拿了 65 stars today 颗星星，比某些人一辈子拿的赞还多 ⭐\n\n⭐ 65 stars today | 📦 总星 48,911 | 🍴 8,110 | 💻 Python\n[🔗 查看项目](https://github.com/shiyu-coder/Kronos)\n\n### 10. MervinPraison/PraisonAI\n\n**MervinPraison/PraisonAI** — 如果你还没 star，那你可能错过了今天的船票。27 stars today 人已经上船了。\n\n⭐ 27 stars today | 📦 总星 10,173 | 🍴 1,805 | 💻 Python\n[🔗 查看项目](https://github.com/MervinPraison/PraisonAI)\n\n---\n\n## 🫡 荣誉提名\n\n- **antoniaci/blackbird** — An OSINT tool to search for accounts by username and email in social networks.  ⭐ 61 stars today\n- **abhinavxd/libredesk** — Open-source, self-hosted customer support desk in a single binary. A lightweight...  ⭐ 169 stars today\n\n---\n\n散会！今天又有 N 个新项目加入了你的「迟早会看」收藏夹。我懂的。\n\n---\n\n*🤖 本文由自动化脚本生成。幽默感如有冒犯，纯属巧合。数据来源：github.com/trending*",
+  "generated_at": "2026-12-13T13:46:01.780188+00:00"
+}
