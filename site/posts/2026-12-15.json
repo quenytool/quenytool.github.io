@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-15",
+  "repos": [
+    {
+      "name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "desc": "Autonomous Hacking Agent for Red Team",
+      "lang": "Python",
+      "stars_today": "1,689 stars today",
+      "total_stars": "15,592",
+      "forks": "2,798"
+    },
+    {
+      "name": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "desc": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "lang": "TypeScript",
+      "stars_today": "3,188 stars today",
+      "total_stars": "106,427",
+      "forks": "10,067"
+    },
+    {
+      "name": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "desc": "The agent that grows with you",
+      "lang": "Python",
+      "stars_today": "671 stars today",
+      "total_stars": "272,896",
+      "forks": "62,540"
+    },
+    {
+      "name": "horizon-rust/horizon",
+      "url": "https://github.com/horizon-rust/horizon",
+      "desc": "Minecraft 26.3 rewritten in Rust.",
+      "lang": "Rust",
+      "stars_today": "1,215 stars today",
+      "total_stars": "13,821",
+      "forks": "2,547"
+    },
+    {
+      "name": "twobirdsfly/Hentai-Park",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "desc": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "lang": "TypeScript",
+      "stars_today": "2,655 stars today",
+      "total_stars": "17,216",
+      "forks": "2,012"
+    },
+    {
+      "name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "desc": "An agentic skills framework & software development methodology that works.",
+      "lang": "Shell",
+      "stars_today": "589 stars today",
+      "total_stars": "338,408",
+      "forks": "30,200"
+    },
+    {
+      "name": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "lang": "JavaScript",
+      "stars_today": "970 stars today",
+      "total_stars": "41,060",
+      "forks": "2,718"
+    },
+    {
+      "name": "shiyu-coder/Kronos",
+      "url": "https://github.com/shiyu-coder/Kronos",
+      "desc": "Kronos: A Foundation Model for the Language of Financial Markets",
+      "lang": "Python",
+      "stars_today": "109 stars today",
+      "total_stars": "49,401",
+      "forks": "8,273"
+    },
+    {
+      "name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+      "lang": "Shell",
+      "stars_today": "904 stars today",
+      "total_stars": "348,089",
+      "forks": "29,568"
+    },
+    {
+      "name": "danieldaeschle/rusty-teams",
+      "url": "https://github.com/danieldaeschle/rusty-teams",
+      "desc": "A fast, native Microsoft Teams chat client.",
+      "lang": "Rust",
+      "stars_today": "616 stars today",
+      "total_stars": "1,713",
+      "forks": "205"
+    },
+    {
+      "name": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "desc": "OpenAI Plugins",
+      "lang": "JavaScript",
+      "stars_today": "232 stars today",
+      "total_stars": "9,078",
+      "forks": "1,181"
+    }
+  ],
+  "blog_md": "# 🌍 GitHub 今日战报：谁在提交代码，谁在制造 issue\n\n> 📅 2026-12-15  |  🔍 共收录 11 个热门项目\n\n警告：以下内容可能导致大量 star 行为、clone 冲动以及「我也能做」的幻觉。请谨慎阅读 ⚠️\n\n---\n\n## 📊 今日统计\n\n主力语言：**Python**: 3 | **TypeScript**: 2 | **Rust**: 2 | **Shell**: 2 | **JavaScript**: 2\n\n> Python 选手：pip install 一下，问题解决了一半。另一半是版本冲突。\n\n---\n\n## 🔥 热门项目 Top 10\n\n### 1. BitterSecurity/Decepticon\n\n**BitterSecurity/Decepticon** — Python 写的，当然好（不是）。Autonomous Hacking Agent for Red Team...  1,689 stars today 人表示「先 star 为敬」。\n\n⭐ 1,689 stars today | 📦 总星 15,592 | 🍴 2,798 | 💻 Python\n[🔗 查看项目](https://github.com/BitterSecurity/Decepticon)\n\n### 2. heygen-com/hyperframes\n\n**heygen-com/hyperframes** — TypeScript 写的，当然好（不是）。Open-source AI video editor: edit your own footage, or creat...  3,188 stars today 人表示「先 star 为敬」。\n\n⭐ 3,188 stars today | 📦 总星 106,427 | 🍴 10,067 | 💻 TypeScript\n[🔗 查看项目](https://github.com/heygen-com/hyperframes)\n\n### 3. NousResearch/hermes-agent\n\n**NousResearch/hermes-agent** — The agent that grows with you... 翻译成人话就是：又一个「简单、快速、强大」的东西，而且这次可能是真的。\n\n⭐ 671 stars today | 📦 总星 272,896 | 🍴 62,540 | 💻 Python\n[🔗 查看项目](https://github.com/NousResearch/hermes-agent)\n\n### 4. horizon-rust/horizon\n\n**horizon-rust/horizon** — Minecraft 26.3 rewritten in Rust....  1,215 stars today 人今天被这个项目征服。它的存在证明了：好代码不需要 README 写三页。\n\n⭐ 1,215 stars today | 📦 总星 13,821 | 🍴 2,547 | 💻 Rust\n[🔗 查看项目](https://github.com/horizon-rust/horizon)\n\n### 5. twobirdsfly/Hentai-Park\n\n**twobirdsfly/Hentai-Park** — 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护...  听起来像个周末项目，但它已经有 17,216 总星了。周末项目，认真的吗？\n\n⭐ 2,655 stars today | 📦 总星 17,216 | 🍴 2,012 | 💻 TypeScript\n[🔗 查看项目](https://github.com/twobirdsfly/Hentai-Park)\n\n### 6. obra/superpowers\n\n**obra/superpowers** — An agentic skills framework & software development methodolo...  听起来像个周末项目，但它已经有 338,408 总星了。周末项目，认真的吗？\n\n⭐ 589 stars today | 📦 总星 338,408 | 🍴 30,200 | 💻 Shell\n[🔗 查看项目](https://github.com/obra/superpowers)\n\n### 7. mksglu/context-mode\n\n**mksglu/context-mode** 今天拿了 970 stars today 颗星星，比某些人一辈子拿的赞还多 ⭐\n\n⭐ 970 stars today | 📦 总星 41,060 | 🍴 2,718 | 💻 JavaScript\n[🔗 查看项目](https://github.com/mksglu/context-mode)\n\n### 8. shiyu-coder/Kronos\n\n**shiyu-coder/Kronos** — Python 写的，当然好（不是）。Kronos: A Foundation Model for the Language of Financial Mar...  109 stars today 人表示「先 star 为敬」。\n\n⭐ 109 stars today | 📦 总星 49,401 | 🍴 8,273 | 💻 Python\n[🔗 查看项目](https://github.com/shiyu-coder/Kronos)\n\n### 9. mattpocock/skills\n\n**mattpocock/skills** — 用 Shell 写就。今天获得了 904 stars today 颗星，证明 Shell 还活着且活得挺好。\n\n⭐ 904 stars today | 📦 总星 348,089 | 🍴 29,568 | 💻 Shell\n[🔗 查看项目](https://github.com/mattpocock/skills)\n\n### 10. danieldaeschle/rusty-teams\n\n**danieldaeschle/rusty-teams** — A fast, native Microsoft Teams chat client.... 翻译成人话就是：又一个「简单、快速、强大」的东西，而且这次可能是真的。\n\n⭐ 616 stars today | 📦 总星 1,713 | 🍴 205 | 💻 Rust\n[🔗 查看项目](https://github.com/danieldaeschle/rusty-teams)\n\n---\n\n## 🫡 荣誉提名\n\n- **openai/plugins** — OpenAI Plugins  ⭐ 232 stars today\n\n---\n\n以上就是今天的 GitHub 热搜。去 star 吧，反正你的 repo 列表已经 3000+ 了，不在乎多几个。\n\n---\n\n*🤖 本文由自动化脚本生成。幽默感如有冒犯，纯属巧合。数据来源：github.com/trending*",
+  "generated_at": "2026-12-15T19:46:53.791902+00:00"
+}
