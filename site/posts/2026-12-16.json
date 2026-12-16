@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-16",
+  "repos": [
+    {
+      "name": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "desc": "OpenAI Plugins",
+      "lang": "JavaScript",
+      "stars_today": "621 stars today",
+      "total_stars": "9,489",
+      "forks": "1,220"
+    },
+    {
+      "name": "danieldaeschle/rusty-teams",
+      "url": "https://github.com/danieldaeschle/rusty-teams",
+      "desc": "A fast, native Microsoft Teams chat client.",
+      "lang": "Rust",
+      "stars_today": "830 stars today",
+      "total_stars": "2,232",
+      "forks": "260"
+    },
+    {
+      "name": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "desc": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "lang": "TypeScript",
+      "stars_today": "2,126 stars today",
+      "total_stars": "107,790",
+      "forks": "10,152"
+    },
+    {
+      "name": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "lang": "HTML",
+      "stars_today": "160 stars today",
+      "total_stars": "70,670",
+      "forks": "6,989"
+    },
+    {
+      "name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+      "lang": "Shell",
+      "stars_today": "1,313 stars today",
+      "total_stars": "348,969",
+      "forks": "29,641"
+    },
+    {
+      "name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "desc": "Autonomous Hacking Agent for Red Team",
+      "lang": "Python",
+      "stars_today": "2,615 stars today",
+      "total_stars": "17,160",
+      "forks": "3,044"
+    },
+    {
+      "name": "Zaneris/passenger",
+      "url": "https://github.com/Zaneris/passenger",
+      "desc": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+      "lang": "C#",
+      "stars_today": "521 stars today",
+      "total_stars": "1,661",
+      "forks": "120"
+    },
+    {
+      "name": "horizon-rust/horizon",
+      "url": "https://github.com/horizon-rust/horizon",
+      "desc": "Minecraft 26.3 rewritten in Rust.",
+      "lang": "Rust",
+      "stars_today": "1,040 stars today",
+      "total_stars": "14,467",
+      "forks": "2,583"
+    },
+    {
+      "name": "jamwithai/production-agentic-rag-course",
+      "url": "https://github.com/jamwithai/production-agentic-rag-course",
+      "desc": "",
+      "lang": "Python",
+      "stars_today": "170 stars today",
+      "total_stars": "10,685",
+      "forks": "2,333"
+    },
+    {
+      "name": "vllm-project/vllm-ascend",
+      "url": "https://github.com/vllm-project/vllm-ascend",
+      "desc": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+      "lang": "Python",
+      "stars_today": "6 stars today",
+      "total_stars": "3,292",
+      "forks": "3,046"
+    },
+    {
+      "name": "aquasecurity/trivy",
+      "url": "https://github.com/aquasecurity/trivy",
+      "desc": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "lang": "Go",
+      "stars_today": "48 stars today",
+      "total_stars": "40,299",
+      "forks": "1,050"
+    },
+    {
+      "name": "gofiber/fiber",
+      "url": "https://github.com/gofiber/fiber",
+      "desc": "⚡️ Express inspired web framework written in Go",
+      "lang": "Go",
+      "stars_today": "27 stars today",
+      "total_stars": "40,461",
+      "forks": "2,290"
+    }
+  ],
+  "blog_md": "# 🔥 GitHub 日报 2026-12-16：今天的代码，明天的 bug\n\n> 📅 2026-12-16  |  🔍 共收录 12 个热门项目\n\n警告：以下内容可能导致大量 star 行为、clone 冲动以及「我也能做」的幻觉。请谨慎阅读 ⚠️\n\n---\n\n## 📊 今日统计\n\n主力语言：**Python**: 3 | **Rust**: 2 | **Go**: 2 | **JavaScript**: 1 | **TypeScript**: 1\n\n> Python 再次上榜。简单、优雅，唯一的问题是缩进错了会爆炸 🐍\n\n---\n\n## 🔥 热门项目 Top 10\n\n### 1. openai/plugins\n\n**openai/plugins** — OpenAI Plugins... 翻译成人话就是：又一个「简单、快速、强大」的东西，而且这次可能是真的。\n\n⭐ 621 stars today | 📦 总星 9,489 | 🍴 1,220 | 💻 JavaScript\n[🔗 查看项目](https://github.com/openai/plugins)\n\n### 2. danieldaeschle/rusty-teams\n\n**danieldaeschle/rusty-teams** — A fast, native Microsoft Teams chat client.... 翻译成人话就是：又一个「简单、快速、强大」的东西，而且这次可能是真的。\n\n⭐ 830 stars today | 📦 总星 2,232 | 🍴 260 | 💻 Rust\n[🔗 查看项目](https://github.com/danieldaeschle/rusty-teams)\n\n### 3. heygen-com/hyperframes\n\n**heygen-com/hyperframes** — 用 TypeScript 写就。今天获得了 2,126 stars today 颗星，证明 TypeScript 还活着且活得挺好。\n\n⭐ 2,126 stars today | 📦 总星 107,790 | 🍴 10,152 | 💻 TypeScript\n[🔗 查看项目](https://github.com/heygen-com/hyperframes)\n\n### 4. shanraisshan/claude-code-best-practice\n\n**shanraisshan/claude-code-best-practice** — 如果你还没 star，那你可能错过了今天的船票。160 stars today 人已经上船了。\n\n⭐ 160 stars today | 📦 总星 70,670 | 🍴 6,989 | 💻 HTML\n[🔗 查看项目](https://github.com/shanraisshan/claude-code-best-practice)\n\n### 5. mattpocock/skills\n\n**mattpocock/skills** — Skills for Real Engineers. Straight from my .agents directory....  1,313 stars today 人今天被这个项目征服。它的存在证明了：好代码不需要 README 写三页。\n\n⭐ 1,313 stars today | 📦 总星 348,969 | 🍴 29,641 | 💻 Shell\n[🔗 查看项目](https://github.com/mattpocock/skills)\n\n### 6. BitterSecurity/Decepticon\n\n**BitterSecurity/Decepticon** — 用 Python 写就。今天获得了 2,615 stars today 颗星，证明 Python 还活着且活得挺好。\n\n⭐ 2,615 stars today | 📦 总星 17,160 | 🍴 3,044 | 💻 Python\n[🔗 查看项目](https://github.com/BitterSecurity/Decepticon)\n\n### 7. Zaneris/passenger\n\n**Zaneris/passenger** — C# 写的，当然好（不是）。An open-source IDE for C# and .NET, built with Avalonia, for...  521 stars today 人表示「先 star 为敬」。\n\n⭐ 521 stars today | 📦 总星 1,661 | 🍴 120 | 💻 C#\n[🔗 查看项目](https://github.com/Zaneris/passenger)\n\n### 8. horizon-rust/horizon\n\n**horizon-rust/horizon** — 用 Rust 写就。今天获得了 1,040 stars today 颗星，证明 Rust 还活着且活得挺好。\n\n⭐ 1,040 stars today | 📦 总星 14,467 | 🍴 2,583 | 💻 Rust\n[🔗 查看项目](https://github.com/horizon-rust/horizon)\n\n### 9. jamwithai/production-agentic-rag-course\n\n**jamwithai/production-agentic-rag-course** — 如果你还没 star，那你可能错过了今天的船票。170 stars today 人已经上船了。\n\n⭐ 170 stars today | 📦 总星 10,685 | 🍴 2,333 | 💻 Python\n[🔗 查看项目](https://github.com/jamwithai/production-agentic-rag-course)\n\n### 10. vllm-project/vllm-ascend\n\n**vllm-project/vllm-ascend** — 如果你还没 star，那你可能错过了今天的船票。6 stars today 人已经上船了。\n\n⭐ 6 stars today | 📦 总星 3,292 | 🍴 3,046 | 💻 Python\n[🔗 查看项目](https://github.com/vllm-project/vllm-ascend)\n\n---\n\n## 🫡 荣誉提名\n\n- **aquasecurity/trivy** — Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes...  ⭐ 48 stars today\n- **gofiber/fiber** — ⚡️ Express inspired web framework written in Go  ⭐ 27 stars today\n\n---\n\n下课！去给这些项目贡献 PR 吧——或者至少把 star 点了，给开发者一点心理安慰。\n\n---\n\n*🤖 本文由自动化脚本生成。幽默感如有冒犯，纯属巧合。数据来源：github.com/trending*",
+  "generated_at": "2026-12-16T11:53:37.355367+00:00"
+}
