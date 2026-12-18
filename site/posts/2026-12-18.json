@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-18",
+  "repos": [
+    {
+      "name": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "desc": "OpenAI Plugins",
+      "lang": "JavaScript",
+      "stars_today": "1,248 stars today",
+      "total_stars": "11,501",
+      "forks": "1,353"
+    },
+    {
+      "name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+      "lang": "Shell",
+      "stars_today": "1,347 stars today",
+      "total_stars": "351,131",
+      "forks": "29,771"
+    },
+    {
+      "name": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "lang": "HTML",
+      "stars_today": "1,265 stars today",
+      "total_stars": "72,769",
+      "forks": "7,112"
+    },
+    {
+      "name": "google-gemini/gemini-skills",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "desc": "Skills for the Gemini API, SDK and model/agent interactions",
+      "lang": "Python",
+      "stars_today": "265 stars today",
+      "total_stars": "6,147",
+      "forks": "652"
+    },
+    {
+      "name": "danieldaeschle/rusty-teams",
+      "url": "https://github.com/danieldaeschle/rusty-teams",
+      "desc": "A fast, native Microsoft Teams chat client.",
+      "lang": "Rust",
+      "stars_today": "670 stars today",
+      "total_stars": "3,116",
+      "forks": "332"
+    },
+    {
+      "name": "gofiber/fiber",
+      "url": "https://github.com/gofiber/fiber",
+      "desc": "⚡️ Express inspired web framework written in Go",
+      "lang": "Go",
+      "stars_today": "385 stars today",
+      "total_stars": "41,026",
+      "forks": "2,251"
+    },
+    {
+      "name": "commaai/openpilot",
+      "url": "https://github.com/commaai/openpilot",
+      "desc": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "lang": "Python",
+      "stars_today": "218 stars today",
+      "total_stars": "65,485",
+      "forks": "11,588"
+    },
+    {
+      "name": "aquasecurity/trivy",
+      "url": "https://github.com/aquasecurity/trivy",
+      "desc": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "lang": "Go",
+      "stars_today": "369 stars today",
+      "total_stars": "40,886",
+      "forks": "1,083"
+    },
+    {
+      "name": "Zaneris/passenger",
+      "url": "https://github.com/Zaneris/passenger",
+      "desc": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
+      "lang": "C#",
+      "stars_today": "386 stars today",
+      "total_stars": "2,207",
+      "forks": "155"
+    },
+    {
+      "name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "desc": "Autonomous Hacking Agent for Red Team",
+      "lang": "Python",
+      "stars_today": "1,419 stars today",
+      "total_stars": "19,390",
+      "forks": "3,265"
+    },
+    {
+      "name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "desc": "An agentic skills framework & software development methodology that works.",
+      "lang": "Shell",
+      "stars_today": "571 stars today",
+      "total_stars": "339,931",
+      "forks": "30,265"
+    }
+  ],
+  "blog_md": "# 🐼 GitHub 趋势速递 2026-12-18：11 个项目今天值得你 star\n\n> 📅 2026-12-18  |  🔍 共收录 11 个热门项目\n\n警告：以下内容可能导致大量 star 行为、clone 冲动以及「我也能做」的幻觉。请谨慎阅读 ⚠️\n\n---\n\n## 📊 今日统计\n\n主力语言：**Python**: 3 | **Shell**: 2 | **Go**: 2 | **JavaScript**: 1 | **HTML**: 1\n\n> Python 选手：pip install 一下，问题解决了一半。另一半是版本冲突。\n\n---\n\n## 🔥 热门项目 Top 10\n\n### 1. openai/plugins\n\n**openai/plugins** — JavaScript 写的，当然好（不是）。OpenAI Plugins...  1,248 stars today 人表示「先 star 为敬」。\n\n⭐ 1,248 stars today | 📦 总星 11,501 | 🍴 1,353 | 💻 JavaScript\n[🔗 查看项目](https://github.com/openai/plugins)\n\n### 2. mattpocock/skills\n\n**mattpocock/skills** — Shell 写的，当然好（不是）。Skills for Real Engineers. Straight from my .agents director...  1,347 stars today 人表示「先 star 为敬」。\n\n⭐ 1,347 stars today | 📦 总星 351,131 | 🍴 29,771 | 💻 Shell\n[🔗 查看项目](https://github.com/mattpocock/skills)\n\n### 3. shanraisshan/claude-code-best-practice\n\n**shanraisshan/claude-code-best-practice** — from vibe coding to agentic engineering - practice makes cla...  听起来像个周末项目，但它已经有 72,769 总星了。周末项目，认真的吗？\n\n⭐ 1,265 stars today | 📦 总星 72,769 | 🍴 7,112 | 💻 HTML\n[🔗 查看项目](https://github.com/shanraisshan/claude-code-best-practice)\n\n### 4. google-gemini/gemini-skills\n\n**google-gemini/gemini-skills** — Python 写的，当然好（不是）。Skills for the Gemini API, SDK and model/agent interactions...  265 stars today 人表示「先 star 为敬」。\n\n⭐ 265 stars today | 📦 总星 6,147 | 🍴 652 | 💻 Python\n[🔗 查看项目](https://github.com/google-gemini/gemini-skills)\n\n### 5. danieldaeschle/rusty-teams\n\n**danieldaeschle/rusty-teams** — A fast, native Microsoft Teams chat client....  听起来像个周末项目，但它已经有 3,116 总星了。周末项目，认真的吗？\n\n⭐ 670 stars today | 📦 总星 3,116 | 🍴 332 | 💻 Rust\n[🔗 查看项目](https://github.com/danieldaeschle/rusty-teams)\n\n### 6. gofiber/fiber\n\n**gofiber/fiber** — Go 写的，当然好（不是）。⚡️ Express inspired web framework written in Go...  385 stars today 人表示「先 star 为敬」。\n\n⭐ 385 stars today | 📦 总星 41,026 | 🍴 2,251 | 💻 Go\n[🔗 查看项目](https://github.com/gofiber/fiber)\n\n### 7. commaai/openpilot\n\n**commaai/openpilot** — Python 写的，当然好（不是）。openpilot is an operating system for robotics. Currently, it...  218 stars today 人表示「先 star 为敬」。\n\n⭐ 218 stars today | 📦 总星 65,485 | 🍴 11,588 | 💻 Python\n[🔗 查看项目](https://github.com/commaai/openpilot)\n\n### 8. aquasecurity/trivy\n\n**aquasecurity/trivy** — Go 写的，当然好（不是）。Find vulnerabilities, misconfigurations, secrets, SBOM in co...  369 stars today 人表示「先 star 为敬」。\n\n⭐ 369 stars today | 📦 总星 40,886 | 🍴 1,083 | 💻 Go\n[🔗 查看项目](https://github.com/aquasecurity/trivy)\n\n### 9. Zaneris/passenger\n\n**Zaneris/passenger** — A free, open-source IDE for C# and .NET on Windows, macOS an...  听起来像个周末项目，但它已经有 2,207 总星了。周末项目，认真的吗？\n\n⭐ 386 stars today | 📦 总星 2,207 | 🍴 155 | 💻 C#\n[🔗 查看项目](https://github.com/Zaneris/passenger)\n\n### 10. BitterSecurity/Decepticon\n\n**BitterSecurity/Decepticon** — Autonomous Hacking Agent for Red Team... 翻译成人话就是：又一个「简单、快速、强大」的东西，而且这次可能是真的。\n\n⭐ 1,419 stars today | 📦 总星 19,390 | 🍴 3,265 | 💻 Python\n[🔗 查看项目](https://github.com/BitterSecurity/Decepticon)\n\n---\n\n## 🫡 荣誉提名\n\n- **obra/superpowers** — An agentic skills framework & software development methodology that works.  ⭐ 571 stars today\n\n---\n\n散会！今天又有 N 个新项目加入了你的「迟早会看」收藏夹。我懂的。\n\n---\n\n*🤖 本文由自动化脚本生成。幽默感如有冒犯，纯属巧合。数据来源：github.com/trending*",
+  "generated_at": "2026-12-18T05:48:30.166287+00:00"
+}
