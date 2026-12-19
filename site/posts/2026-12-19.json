@@ -1,0 +1,124 @@
+{
+  "date": "2026-12-19",
+  "repos": [
+    {
+      "name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+      "lang": "Shell",
+      "stars_today": "1,243 stars today",
+      "total_stars": "352,242",
+      "forks": "29,866"
+    },
+    {
+      "name": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "lang": "TypeScript",
+      "stars_today": "677 stars today",
+      "total_stars": "4,245",
+      "forks": "286"
+    },
+    {
+      "name": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "desc": "OpenAI Plugins",
+      "lang": "JavaScript",
+      "stars_today": "1,136 stars today",
+      "total_stars": "12,079",
+      "forks": "1,416"
+    },
+    {
+      "name": "php/php-src",
+      "url": "https://github.com/php/php-src",
+      "desc": "The PHP Interpreter",
+      "lang": "C",
+      "stars_today": "24 stars today",
+      "total_stars": "42,004",
+      "forks": "8,566"
+    },
+    {
+      "name": "google-gemini/gemini-skills",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "desc": "Skills for the Gemini API, SDK and model/agent interactions",
+      "lang": "Python",
+      "stars_today": "718 stars today",
+      "total_stars": "6,664",
+      "forks": "683"
+    },
+    {
+      "name": "commaai/openpilot",
+      "url": "https://github.com/commaai/openpilot",
+      "desc": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "lang": "Python",
+      "stars_today": "719 stars today",
+      "total_stars": "65,897",
+      "forks": "11,623"
+    },
+    {
+      "name": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "lang": "HTML",
+      "stars_today": "1,184 stars today",
+      "total_stars": "73,729",
+      "forks": "7,154"
+    },
+    {
+      "name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "desc": "An agentic skills framework & software development methodology that works.",
+      "lang": "Shell",
+      "stars_today": "712 stars today",
+      "total_stars": "340,528",
+      "forks": "30,309"
+    },
+    {
+      "name": "unitycatalog/unitycatalog",
+      "url": "https://github.com/unitycatalog/unitycatalog",
+      "desc": "Open, Multi-modal Catalog for Data & AI",
+      "lang": "Java",
+      "stars_today": "68 stars today",
+      "total_stars": "4,094",
+      "forks": "761"
+    },
+    {
+      "name": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "lang": "Rust",
+      "stars_today": "24 stars today",
+      "total_stars": "10,671",
+      "forks": "889"
+    },
+    {
+      "name": "aquasecurity/trivy",
+      "url": "https://github.com/aquasecurity/trivy",
+      "desc": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "lang": "Go",
+      "stars_today": "323 stars today",
+      "total_stars": "41,147",
+      "forks": "1,093"
+    },
+    {
+      "name": "vllm-project/vllm-ascend",
+      "url": "https://github.com/vllm-project/vllm-ascend",
+      "desc": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+      "lang": "Python",
+      "stars_today": "22 stars today",
+      "total_stars": "3,528",
+      "forks": "3,081"
+    },
+    {
+      "name": "NVIDIA/physicsnemo",
+      "url": "https://github.com/NVIDIA/physicsnemo",
+      "desc": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+      "lang": "Python",
+      "stars_today": "38 stars today",
+      "total_stars": "3,869",
+      "forks": "894"
+    }
+  ],
+  "blog_md": "# 🌍 GitHub 今日战报：谁在提交代码，谁在制造 issue\n\n> 📅 2026-12-19  |  🔍 共收录 13 个热门项目\n\n又到了一天一度的「看看别人在卷什么」环节。准备好你的 star 键，Let's go 🚀\n\n---\n\n## 📊 今日统计\n\n主力语言：**Python**: 4 | **Shell**: 2 | **TypeScript**: 1 | **JavaScript**: 1 | **C**: 1\n\n> Python 再次上榜。简单、优雅，唯一的问题是缩进错了会爆炸 🐍\n\n---\n\n## 🔥 热门项目 Top 10\n\n### 1. mattpocock/skills\n\n**mattpocock/skills** — 如果你还没 star，那你可能错过了今天的船票。1,243 stars today 人已经上船了。\n\n⭐ 1,243 stars today | 📦 总星 352,242 | 🍴 29,866 | 💻 Shell\n[🔗 查看项目](https://github.com/mattpocock/skills)\n\n### 2. Leonxlnx/cinetic\n\n**Leonxlnx/cinetic** — 用 TypeScript 写就。今天获得了 677 stars today 颗星，证明 TypeScript 还活着且活得挺好。\n\n⭐ 677 stars today | 📦 总星 4,245 | 🍴 286 | 💻 TypeScript\n[🔗 查看项目](https://github.com/Leonxlnx/cinetic)\n\n### 3. openai/plugins\n\n**openai/plugins** — OpenAI Plugins...  听起来像个周末项目，但它已经有 12,079 总星了。周末项目，认真的吗？\n\n⭐ 1,136 stars today | 📦 总星 12,079 | 🍴 1,416 | 💻 JavaScript\n[🔗 查看项目](https://github.com/openai/plugins)\n\n### 4. php/php-src\n\n**php/php-src** — 如果你还没 star，那你可能错过了今天的船票。24 stars today 人已经上船了。\n\n⭐ 24 stars today | 📦 总星 42,004 | 🍴 8,566 | 💻 C\n[🔗 查看项目](https://github.com/php/php-src)\n\n### 5. google-gemini/gemini-skills\n\n**google-gemini/gemini-skills** — Skills for the Gemini API, SDK and model/agent interactions...  听起来像个周末项目，但它已经有 6,664 总星了。周末项目，认真的吗？\n\n⭐ 718 stars today | 📦 总星 6,664 | 🍴 683 | 💻 Python\n[🔗 查看项目](https://github.com/google-gemini/gemini-skills)\n\n### 6. commaai/openpilot\n\n**commaai/openpilot** — Python 写的，当然好（不是）。openpilot is an operating system for robotics. Currently, it...  719 stars today 人表示「先 star 为敬」。\n\n⭐ 719 stars today | 📦 总星 65,897 | 🍴 11,623 | 💻 Python\n[🔗 查看项目](https://github.com/commaai/openpilot)\n\n### 7. shanraisshan/claude-code-best-practice\n\n**shanraisshan/claude-code-best-practice** — HTML 写的，当然好（不是）。from vibe coding to agentic engineering - practice makes cla...  1,184 stars today 人表示「先 star 为敬」。\n\n⭐ 1,184 stars today | 📦 总星 73,729 | 🍴 7,154 | 💻 HTML\n[🔗 查看项目](https://github.com/shanraisshan/claude-code-best-practice)\n\n### 8. obra/superpowers\n\n**obra/superpowers** — 用 Shell 写就。今天获得了 712 stars today 颗星，证明 Shell 还活着且活得挺好。\n\n⭐ 712 stars today | 📦 总星 340,528 | 🍴 30,309 | 💻 Shell\n[🔗 查看项目](https://github.com/obra/superpowers)\n\n### 9. unitycatalog/unitycatalog\n\n**unitycatalog/unitycatalog** — Open, Multi-modal Catalog for Data & AI...  听起来像个周末项目，但它已经有 4,094 总星了。周末项目，认真的吗？\n\n⭐ 68 stars today | 📦 总星 4,094 | 🍴 761 | 💻 Java\n[🔗 查看项目](https://github.com/unitycatalog/unitycatalog)\n\n### 10. fastrepl/anarlog\n\n**fastrepl/anarlog** — Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite...  24 stars today 人今天被这个项目征服。它的存在证明了：好代码不需要 README 写三页。\n\n⭐ 24 stars today | 📦 总星 10,671 | 🍴 889 | 💻 Rust\n[🔗 查看项目](https://github.com/fastrepl/anarlog)\n\n---\n\n## 🫡 荣誉提名\n\n- **aquasecurity/trivy** — Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes...  ⭐ 323 stars today\n- **vllm-project/vllm-ascend** — Community maintained hardware plugin for vLLM on Huawei Ascend  ⭐ 22 stars today\n- **NVIDIA/physicsnemo** — PhysicsNeMo is an open-source framework for researching, implementing, training,...  ⭐ 38 stars today\n\n---\n\n如果你觉得这些项目不够有趣，不妨自己造一个——然后你就会发现，GitHub Trending 上的项目背后都是无数个不眠之夜。🌙\n\n---\n\n*🤖 本文由自动化脚本生成。幽默感如有冒犯，纯属巧合。数据来源：github.com/trending*",
+  "generated_at": "2026-12-19T05:38:57.028785+00:00"
+}
