@@ -1,0 +1,133 @@
+{
+  "date": "2026-12-20",
+  "repos": [
+    {
+      "name": "google/GNM",
+      "url": "https://github.com/google/GNM",
+      "desc": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "lang": "Python",
+      "stars_today": "351 stars today",
+      "total_stars": "3,167",
+      "forks": "296"
+    },
+    {
+      "name": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "lang": "TypeScript",
+      "stars_today": "1,319 stars today",
+      "total_stars": "5,577",
+      "forks": "358"
+    },
+    {
+      "name": "sickn33/agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "desc": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "lang": "Python",
+      "stars_today": "91 stars today",
+      "total_stars": "52,266",
+      "forks": "7,601"
+    },
+    {
+      "name": "HiveForensics-AI/knolo-core",
+      "url": "https://github.com/HiveForensics-AI/knolo-core",
+      "desc": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+      "lang": "JavaScript",
+      "stars_today": "21 stars today",
+      "total_stars": "520",
+      "forks": "280"
+    },
+    {
+      "name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+      "lang": "Shell",
+      "stars_today": "1,170 stars today",
+      "total_stars": "353,206",
+      "forks": "29,939"
+    },
+    {
+      "name": "commaai/openpilot",
+      "url": "https://github.com/commaai/openpilot",
+      "desc": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "lang": "Python",
+      "stars_today": "382 stars today",
+      "total_stars": "66,260",
+      "forks": "11,642"
+    },
+    {
+      "name": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "lang": "Rust",
+      "stars_today": "595 stars today",
+      "total_stars": "11,187",
+      "forks": "910"
+    },
+    {
+      "name": "NVIDIA/physicsnemo",
+      "url": "https://github.com/NVIDIA/physicsnemo",
+      "desc": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+      "lang": "Python",
+      "stars_today": "304 stars today",
+      "total_stars": "4,174",
+      "forks": "910"
+    },
+    {
+      "name": "antirez/ds4",
+      "url": "https://github.com/antirez/ds4",
+      "desc": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+      "lang": "C",
+      "stars_today": "77 stars today",
+      "total_stars": "24,902",
+      "forks": "2,448"
+    },
+    {
+      "name": "0x4m4/hexstrike-ai",
+      "url": "https://github.com/0x4m4/hexstrike-ai",
+      "desc": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+      "lang": "Python",
+      "stars_today": "299 stars today",
+      "total_stars": "15,843",
+      "forks": "3,280"
+    },
+    {
+      "name": "seemoo-lab/openhaystack",
+      "url": "https://github.com/seemoo-lab/openhaystack",
+      "desc": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
+      "lang": "Swift",
+      "stars_today": "128 stars today",
+      "total_stars": "15,027",
+      "forks": "756"
+    },
+    {
+      "name": "immich-app/immich",
+      "url": "https://github.com/immich-app/immich",
+      "desc": "High performance self-hosted photo and video management solution.",
+      "lang": "TypeScript",
+      "stars_today": "165 stars today",
+      "total_stars": "122,426",
+      "forks": "7,961"
+    },
+    {
+      "name": "google-gemini/gemini-skills",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "desc": "Skills for the Gemini API, SDK and model/agent interactions",
+      "lang": "Python",
+      "stars_today": "464 stars today",
+      "total_stars": "7,187",
+      "forks": "723"
+    },
+    {
+      "name": "HKUDS/Vibe-Trading",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "desc": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "lang": "Python",
+      "stars_today": "78 stars today",
+      "total_stars": "40,809",
+      "forks": "6,584"
+    }
+  ],
+  "blog_md": "# 📡 GitHub 雷达 2026-12-20：GNM 带着 351 stars today 颗星杀过来了\n\n> 📅 2026-12-20  |  🔍 共收录 14 个热门项目\n\n众所周知，GitHub Trending 是程序员界的「今日头条」。今日头条播报开始 📢\n\n---\n\n## 📊 今日统计\n\n主力语言：**Python**: 7 | **TypeScript**: 2 | **JavaScript**: 1 | **Shell**: 1 | **Rust**: 1\n\n> Python 再次上榜。简单、优雅，唯一的问题是缩进错了会爆炸 🐍\n\n---\n\n## 🔥 热门项目 Top 10\n\n### 1. google/GNM\n\n**google/GNM** — 如果你还没 star，那你可能错过了今天的船票。351 stars today 人已经上船了。\n\n⭐ 351 stars today | 📦 总星 3,167 | 🍴 296 | 💻 Python\n[🔗 查看项目](https://github.com/google/GNM)\n\n### 2. Leonxlnx/cinetic\n\n**Leonxlnx/cinetic** — Cinematic launch films and motion design from code, directed...  听起来像个周末项目，但它已经有 5,577 总星了。周末项目，认真的吗？\n\n⭐ 1,319 stars today | 📦 总星 5,577 | 🍴 358 | 💻 TypeScript\n[🔗 查看项目](https://github.com/Leonxlnx/cinetic)\n\n### 3. sickn33/agentic-awesome-skills\n\n**sickn33/agentic-awesome-skills** — 用 Python 写就。今天获得了 91 stars today 颗星，证明 Python 还活着且活得挺好。\n\n⭐ 91 stars today | 📦 总星 52,266 | 🍴 7,601 | 💻 Python\n[🔗 查看项目](https://github.com/sickn33/agentic-awesome-skills)\n\n### 4. HiveForensics-AI/knolo-core\n\n**HiveForensics-AI/knolo-core** — JavaScript 写的，当然好（不是）。The open framework AI agents use to share knowledge with one...  21 stars today 人表示「先 star 为敬」。\n\n⭐ 21 stars today | 📦 总星 520 | 🍴 280 | 💻 JavaScript\n[🔗 查看项目](https://github.com/HiveForensics-AI/knolo-core)\n\n### 5. mattpocock/skills\n\n**mattpocock/skills** 今天拿了 1,170 stars today 颗星星，比某些人一辈子拿的赞还多 ⭐\n\n⭐ 1,170 stars today | 📦 总星 353,206 | 🍴 29,939 | 💻 Shell\n[🔗 查看项目](https://github.com/mattpocock/skills)\n\n### 6. commaai/openpilot\n\n**commaai/openpilot** — 用 Python 写就。今天获得了 382 stars today 颗星，证明 Python 还活着且活得挺好。\n\n⭐ 382 stars today | 📦 总星 66,260 | 🍴 11,642 | 💻 Python\n[🔗 查看项目](https://github.com/commaai/openpilot)\n\n### 7. fastrepl/anarlog\n\n**fastrepl/anarlog** — 用 Rust 写就。今天获得了 595 stars today 颗星，证明 Rust 还活着且活得挺好。\n\n⭐ 595 stars today | 📦 总星 11,187 | 🍴 910 | 💻 Rust\n[🔗 查看项目](https://github.com/fastrepl/anarlog)\n\n### 8. NVIDIA/physicsnemo\n\n**NVIDIA/physicsnemo** — PhysicsNeMo is an open-source framework for researching, implementing, training,...  304 stars today 人今天被这个项目征服。它的存在证明了：好代码不需要 README 写三页。\n\n⭐ 304 stars today | 📦 总星 4,174 | 🍴 910 | 💻 Python\n[🔗 查看项目](https://github.com/NVIDIA/physicsnemo)\n\n### 9. antirez/ds4\n\n**antirez/ds4** — C 写的，当然好（不是）。DeepSeek 4 Flash and PRO local inference engine for Metal, C...  77 stars today 人表示「先 star 为敬」。\n\n⭐ 77 stars today | 📦 总星 24,902 | 🍴 2,448 | 💻 C\n[🔗 查看项目](https://github.com/antirez/ds4)\n\n### 10. 0x4m4/hexstrike-ai\n\n**0x4m4/hexstrike-ai** — HexStrike AI MCP Agents is an advanced MCP server that lets ...  听起来像个周末项目，但它已经有 15,843 总星了。周末项目，认真的吗？\n\n⭐ 299 stars today | 📦 总星 15,843 | 🍴 3,280 | 💻 Python\n[🔗 查看项目](https://github.com/0x4m4/hexstrike-ai)\n\n---\n\n## 🫡 荣誉提名\n\n- **seemoo-lab/openhaystack** — Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devi...  ⭐ 128 stars today\n- **immich-app/immich** — High performance self-hosted photo and video management solution.  ⭐ 165 stars today\n- **google-gemini/gemini-skills** — Skills for the Gemini API, SDK and model/agent interactions  ⭐ 464 stars today\n- **HKUDS/Vibe-Trading** — \"Vibe-Trading: Your Personal Trading Agent\"  ⭐ 78 stars today\n\n---\n\n以上就是今天的 GitHub 热搜。去 star 吧，反正你的 repo 列表已经 3000+ 了，不在乎多几个。\n\n---\n\n*🤖 本文由自动化脚本生成。幽默感如有冒犯，纯属巧合。数据来源：github.com/trending*",
+  "generated_at": "2026-12-20T05:31:41.310300+00:00"
+}
