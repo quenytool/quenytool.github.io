@@ -1,0 +1,213 @@
+{
+  "date": "2026-12-24",
+  "repos": [
+    {
+      "name": "mlflow/mlflow",
+      "url": "https://github.com/mlflow/mlflow",
+      "desc": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+      "lang": "Python",
+      "stars_today": "14 stars today",
+      "total_stars": "29,760",
+      "forks": "6,812"
+    },
+    {
+      "name": "pydantic/pydantic",
+      "url": "https://github.com/pydantic/pydantic",
+      "desc": "Data validation using Python type hints",
+      "lang": "Python",
+      "stars_today": "34 stars today",
+      "total_stars": "30,294",
+      "forks": "3,411"
+    },
+    {
+      "name": "apache/kafka",
+      "url": "https://github.com/apache/kafka",
+      "desc": "Apache Kafka - A distributed event streaming platform",
+      "lang": "Java",
+      "stars_today": "17 stars today",
+      "total_stars": "34,497",
+      "forks": "15,793"
+    },
+    {
+      "name": "solidjs/solid",
+      "url": "https://github.com/solidjs/solid",
+      "desc": "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
+      "lang": "TypeScript",
+      "total_stars": "37,238",
+      "forks": "1,265"
+    },
+    {
+      "name": "sveltejs/svelte",
+      "url": "https://github.com/sveltejs/svelte",
+      "desc": "web development for the rest of us",
+      "lang": "JavaScript",
+      "stars_today": "24 stars today",
+      "total_stars": "90,279",
+      "forks": "5,442"
+    },
+    {
+      "name": "golang/go",
+      "url": "https://github.com/golang/go",
+      "desc": "The Go programming language",
+      "lang": "Go",
+      "stars_today": "45 stars today",
+      "total_stars": "138,445",
+      "forks": "19,595"
+    },
+    {
+      "name": "dmlc/xgboost",
+      "url": "https://github.com/dmlc/xgboost",
+      "desc": "Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow",
+      "lang": "C++",
+      "stars_today": "5 stars today",
+      "total_stars": "29,205",
+      "forks": "9,049"
+    },
+    {
+      "name": "vllm-project/vllm",
+      "url": "https://github.com/vllm-project/vllm",
+      "desc": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+      "lang": "Python",
+      "stars_today": "55 stars today",
+      "total_stars": "99,466",
+      "forks": "26,734"
+    },
+    {
+      "name": "n8n-io/n8n",
+      "url": "https://github.com/n8n-io/n8n",
+      "desc": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+      "lang": "TypeScript",
+      "stars_today": "139 stars today",
+      "total_stars": "215,247",
+      "forks": "61,973"
+    },
+    {
+      "name": "electron/electron",
+      "url": "https://github.com/electron/electron",
+      "desc": "Build cross-platform desktop apps with JavaScript, HTML, and CSS",
+      "lang": "C++",
+      "stars_today": "17 stars today",
+      "total_stars": "124,569",
+      "forks": "18,011"
+    },
+    {
+      "name": "eslint/eslint",
+      "url": "https://github.com/eslint/eslint",
+      "desc": "Find and fix problems in your JavaScript code.",
+      "lang": "JavaScript",
+      "stars_today": "4 stars today",
+      "total_stars": "27,795",
+      "forks": "5,241"
+    },
+    {
+      "name": "ruvnet/RuView",
+      "url": "https://github.com/ruvnet/RuView",
+      "desc": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+      "lang": "Rust",
+      "stars_today": "649 stars today",
+      "total_stars": "110,208",
+      "forks": "14,188"
+    },
+    {
+      "name": "gohugoio/hugo",
+      "url": "https://github.com/gohugoio/hugo",
+      "desc": "The world’s fastest framework for building websites.",
+      "lang": "Go",
+      "stars_today": "14 stars today",
+      "total_stars": "90,972",
+      "forks": "8,494"
+    },
+    {
+      "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "lang": "Python",
+      "stars_today": "1,249 stars today",
+      "total_stars": "168,855",
+      "forks": "17,625"
+    },
+    {
+      "name": "mongodb/mongo",
+      "url": "https://github.com/mongodb/mongo",
+      "desc": "The MongoDB Database",
+      "lang": "C++",
+      "stars_today": "7 stars today",
+      "total_stars": "28,820",
+      "forks": "5,872"
+    },
+    {
+      "name": "keycloak/keycloak",
+      "url": "https://github.com/keycloak/keycloak",
+      "desc": "Open Source Identity and Access Management For Modern Applications and Services",
+      "lang": "Java",
+      "stars_today": "23 stars today",
+      "total_stars": "38,668",
+      "forks": "9,423"
+    },
+    {
+      "name": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "lang": "Python",
+      "stars_today": "851 stars today",
+      "total_stars": "8,953",
+      "forks": "876"
+    },
+    {
+      "name": "NVIDIA/NOCA",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "desc": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "lang": "Python",
+      "stars_today": "2,957 stars today",
+      "total_stars": "11,438",
+      "forks": "945"
+    },
+    {
+      "name": "earendil-works/pi",
+      "url": "https://github.com/earendil-works/pi",
+      "desc": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+      "lang": "TypeScript",
+      "stars_today": "526 stars today",
+      "total_stars": "129,083",
+      "forks": "16,776"
+    },
+    {
+      "name": "appwrite/appwrite",
+      "url": "https://github.com/appwrite/appwrite",
+      "desc": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
+      "lang": "TypeScript",
+      "stars_today": "34 stars today",
+      "total_stars": "59,292",
+      "forks": "5,942"
+    },
+    {
+      "name": "alibaba/open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "desc": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "lang": "Go",
+      "stars_today": "414 stars today",
+      "total_stars": "60,531",
+      "forks": "4,683"
+    },
+    {
+      "name": "mrdoob/three.js",
+      "url": "https://github.com/mrdoob/three.js",
+      "desc": "JavaScript 3D Library.",
+      "lang": "JavaScript",
+      "stars_today": "150 stars today",
+      "total_stars": "122,400",
+      "forks": "37,471"
+    },
+    {
+      "name": "evanw/esbuild",
+      "url": "https://github.com/evanw/esbuild",
+      "desc": "An extremely fast bundler for the web",
+      "lang": "Go",
+      "stars_today": "4 stars today",
+      "total_stars": "40,359",
+      "forks": "1,448"
+    }
+  ],
+  "blog_md": "# 🚀 今日 GitHub 热搜：mlflow 霸榜，开发者集体失眠\n\n> 📅 2026-12-24  |  🔍 共收录 23 个热门项目\n\n众所周知，GitHub Trending 是程序员界的「今日头条」。今日头条播报开始 📢\n\n---\n\n## 📊 今日统计\n\n主力语言：**Python**: 6 | **TypeScript**: 4 | **Go**: 4 | **JavaScript**: 3 | **C++**: 3\n\n> Python 选手：pip install 一下，问题解决了一半。另一半是版本冲突。\n\n---\n\n## 🔥 热门项目 Top 10\n\n### 1. mlflow/mlflow\n\n**mlflow/mlflow** — The open source AI engineering platform for agents, LLMs, and ML models. MLflow ...  14 stars today 人今天被这个项目征服。它的存在证明了：好代码不需要 README 写三页。\n\n⭐ 14 stars today | 📦 总星 29,760 | 🍴 6,812 | 💻 Python\n[🔗 查看项目](https://github.com/mlflow/mlflow)\n\n### 2. pydantic/pydantic\n\n**pydantic/pydantic** — 用 Python 写就。今天获得了 34 stars today 颗星，证明 Python 还活着且活得挺好。\n\n⭐ 34 stars today | 📦 总星 30,294 | 🍴 3,411 | 💻 Python\n[🔗 查看项目](https://github.com/pydantic/pydantic)\n\n### 3. apache/kafka\n\n**apache/kafka** — Apache Kafka - A distributed event streaming platform...  17 stars today 人今天被这个项目征服。它的存在证明了：好代码不需要 README 写三页。\n\n⭐ 17 stars today | 📦 总星 34,497 | 🍴 15,793 | 💻 Java\n[🔗 查看项目](https://github.com/apache/kafka)\n\n### 4. solidjs/solid\n\n**solidjs/solid** — 如果你还没 star，那你可能错过了今天的船票。? 人已经上船了。\n\n📦 总星 37,238 | 🍴 1,265 | 💻 TypeScript\n[🔗 查看项目](https://github.com/solidjs/solid)\n\n### 5. sveltejs/svelte\n\n**sveltejs/svelte** 今天拿了 24 stars today 颗星星，比某些人一辈子拿的赞还多 ⭐\n\n⭐ 24 stars today | 📦 总星 90,279 | 🍴 5,442 | 💻 JavaScript\n[🔗 查看项目](https://github.com/sveltejs/svelte)\n\n### 6. golang/go\n\n**golang/go** — The Go programming language... 翻译成人话就是：又一个「简单、快速、强大」的东西，而且这次可能是真的。\n\n⭐ 45 stars today | 📦 总星 138,445 | 🍴 19,595 | 💻 Go\n[🔗 查看项目](https://github.com/golang/go)\n\n### 7. dmlc/xgboost\n\n**dmlc/xgboost** — Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library...  5 stars today 人今天被这个项目征服。它的存在证明了：好代码不需要 README 写三页。\n\n⭐ 5 stars today | 📦 总星 29,205 | 🍴 9,049 | 💻 C++\n[🔗 查看项目](https://github.com/dmlc/xgboost)\n\n### 8. vllm-project/vllm\n\n**vllm-project/vllm** — Python 写的，当然好（不是）。A high-throughput and memory-efficient inference and serving...  55 stars today 人表示「先 star 为敬」。\n\n⭐ 55 stars today | 📦 总星 99,466 | 🍴 26,734 | 💻 Python\n[🔗 查看项目](https://github.com/vllm-project/vllm)\n\n### 9. n8n-io/n8n\n\n**n8n-io/n8n** — Fair-code workflow automation platform with native AI capabi...  听起来像个周末项目，但它已经有 215,247 总星了。周末项目，认真的吗？\n\n⭐ 139 stars today | 📦 总星 215,247 | 🍴 61,973 | 💻 TypeScript\n[🔗 查看项目](https://github.com/n8n-io/n8n)\n\n### 10. electron/electron\n\n**electron/electron** — C++ 写的，当然好（不是）。Build cross-platform desktop apps with JavaScript, HTML, and...  17 stars today 人表示「先 star 为敬」。\n\n⭐ 17 stars today | 📦 总星 124,569 | 🍴 18,011 | 💻 C++\n[🔗 查看项目](https://github.com/electron/electron)\n\n---\n\n## 🫡 荣誉提名\n\n- **eslint/eslint** — Find and fix problems in your JavaScript code.  ⭐ 4 stars today\n- **ruvnet/RuView** — π RuView turns commodity WiFi signals into real-time spatial intelligence, vital...  ⭐ 649 stars today\n- **gohugoio/hugo** — The world’s fastest framework for building websites.  ⭐ 14 stars today\n- **nextlevelbuilder/ui-ux-pro-max-skill** — An AI skill that provides design intelligence for building professional UI/UX ac...  ⭐ 1,249 stars today\n- **mongodb/mongo** — The MongoDB Database  ⭐ 7 stars today\n\n---\n\n如果你觉得这些项目不够有趣，不妨自己造一个——然后你就会发现，GitHub Trending 上的项目背后都是无数个不眠之夜。🌙\n\n---\n\n*🤖 本文由自动化脚本生成。幽默感如有冒犯，纯属巧合。数据来源：github.com/trending*",
+  "generated_at": "2026-12-24T06:36:44.568243+00:00"
+}

@@ -1288,5 +1288,11 @@
     "count": 20,
     "top_repo": "NVIDIA/NOCA",
     "top_stars": "2,518 stars today"
+  },
+  {
+    "date": "2026-12-24",
+    "count": 23,
+    "top_repo": "mlflow/mlflow",
+    "top_stars": "14 stars today"
   }
 ]
