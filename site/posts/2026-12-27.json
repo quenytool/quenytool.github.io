@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-27",
+  "repos": [
+    {
+      "name": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "desc": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "lang": "Python",
+      "stars_today": "1,276 stars today",
+      "total_stars": "19,935",
+      "forks": "2,742"
+    },
+    {
+      "name": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "lang": "Python",
+      "stars_today": "512 stars today",
+      "total_stars": "8,223",
+      "forks": "777"
+    },
+    {
+      "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "lang": "Python",
+      "stars_today": "1,299 stars today",
+      "total_stars": "173,273",
+      "forks": "17,973"
+    },
+    {
+      "name": "google/or-tools",
+      "url": "https://github.com/google/or-tools",
+      "desc": "Google's Operations Research tools:",
+      "lang": "C++",
+      "stars_today": "207 stars today",
+      "total_stars": "15,468",
+      "forks": "2,696"
+    },
+    {
+      "name": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "lang": "Python",
+      "stars_today": "1,380 stars today",
+      "total_stars": "13,233",
+      "forks": "1,209"
+    },
+    {
+      "name": "anthropics/claude-code-action",
+      "url": "https://github.com/anthropics/claude-code-action",
+      "desc": "",
+      "lang": "TypeScript",
+      "stars_today": "253 stars today",
+      "total_stars": "11,080",
+      "forks": "2,423"
+    },
+    {
+      "name": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "desc": "The Open Standard for Generative UI",
+      "lang": "TypeScript",
+      "stars_today": "938 stars today",
+      "total_stars": "26,976",
+      "forks": "1,754"
+    },
+    {
+      "name": "alibaba/open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "desc": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "lang": "Go",
+      "stars_today": "433 stars today",
+      "total_stars": "61,993",
+      "forks": "4,804"
+    },
+    {
+      "name": "google-gemini/demolab",
+      "url": "https://github.com/google-gemini/demolab",
+      "desc": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "lang": "JavaScript",
+      "stars_today": "740 stars today",
+      "total_stars": "10,898",
+      "forks": "670"
+    },
+    {
+      "name": "future-agi/future-agi",
+      "url": "https://github.com/future-agi/future-agi",
+      "desc": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+      "lang": "Python",
+      "stars_today": "906 stars today",
+      "total_stars": "6,617",
+      "forks": "804"
+    },
+    {
+      "name": "sergebulaev/linkedin-skills",
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "desc": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+      "lang": "Python",
+      "stars_today": "71 stars today",
+      "total_stars": "7,406",
+      "forks": "1,125"
+    },
+    {
+      "name": "meta/astryx",
+      "url": "https://github.com/meta/astryx",
+      "desc": "An open source design system that's fully customizable and agent ready",
+      "lang": "TypeScript",
+      "stars_today": "183 stars today",
+      "total_stars": "37,910",
+      "forks": "2,880"
+    },
+    {
+      "name": "RxinnotRstar/Rxinns-video-museum",
+      "url": "https://github.com/RxinnotRstar/Rxinns-video-museum",
+      "desc": "收录某些奇怪的视频。",
+      "lang": "JavaScript",
+      "stars_today": "930 stars today",
+      "total_stars": "6,446",
+      "forks": "395"
+    },
+    {
+      "name": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "desc": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "lang": "Python",
+      "stars_today": "71 stars today",
+      "total_stars": "86,532",
+      "forks": "7,071"
+    },
+    {
+      "name": "agegr/pi-web",
+      "url": "https://github.com/agegr/pi-web",
+      "desc": "Web UI for the pi coding agent",
+      "lang": "TypeScript",
+      "stars_today": "157 stars today",
+      "total_stars": "9,375",
+      "forks": "1,424"
+    }
+  ],
+  "blog_md": "# 🌍 GitHub 今日战报：谁在提交代码，谁在制造 issue\n\n> 📅 2026-12-27  |  🔍 共收录 15 个热门项目\n\n每天打开 GitHub Trending 的瞬间，就像拆盲盒——你不知道会看到一个改变世界的项目，还是又一个「用 Rust 重写一切」的尝试。今日拆盒结果如下：\n\n---\n\n## 📊 今日统计\n\n主力语言：**Python**: 7 | **TypeScript**: 4 | **JavaScript**: 2 | **C++**: 1 | **Go**: 1\n\n> Python 再次上榜。简单、优雅，唯一的问题是缩进错了会爆炸 🐍\n\n---\n\n## 🔥 热门项目 Top 10\n\n### 1. Thysrael/Horizon\n\n**Thysrael/Horizon** — 如果你还没 star，那你可能错过了今天的船票。1,276 stars today 人已经上船了。\n\n⭐ 1,276 stars today | 📦 总星 19,935 | 🍴 2,742 | 💻 Python\n[🔗 查看项目](https://github.com/Thysrael/Horizon)\n\n### 2. 0x0funky/agent-sprite-forge\n\n**0x0funky/agent-sprite-forge** 今天拿了 512 stars today 颗星星，比某些人一辈子拿的赞还多 ⭐\n\n⭐ 512 stars today | 📦 总星 8,223 | 🍴 777 | 💻 Python\n[🔗 查看项目](https://github.com/0x0funky/agent-sprite-forge)\n\n### 3. nextlevelbuilder/ui-ux-pro-max-skill\n\n**nextlevelbuilder/ui-ux-pro-max-skill** — 如果你还没 star，那你可能错过了今天的船票。1,299 stars today 人已经上船了。\n\n⭐ 1,299 stars today | 📦 总星 173,273 | 🍴 17,973 | 💻 Python\n[🔗 查看项目](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)\n\n### 4. google/or-tools\n\n**google/or-tools** — Google's Operations Research tools:...  听起来像个周末项目，但它已经有 15,468 总星了。周末项目，认真的吗？\n\n⭐ 207 stars today | 📦 总星 15,468 | 🍴 2,696 | 💻 C++\n[🔗 查看项目](https://github.com/google/or-tools)\n\n### 5. kalil0321/reverse-api-engineer\n\n**kalil0321/reverse-api-engineer** — Reverse engineer any website into a typed API client. Works with Claud... 翻译成人话就是：又一个「简单、快速、强大」的东西，而且这次可能是真的。\n\n⭐ 1,380 stars today | 📦 总星 13,233 | 🍴 1,209 | 💻 Python\n[🔗 查看项目](https://github.com/kalil0321/reverse-api-engineer)\n\n### 6. anthropics/claude-code-action\n\n**anthropics/claude-code-action** — TypeScript 写的，当然好（不是）。...  253 stars today 人表示「先 star 为敬」。\n\n⭐ 253 stars today | 📦 总星 11,080 | 🍴 2,423 | 💻 TypeScript\n[🔗 查看项目](https://github.com/anthropics/claude-code-action)\n\n### 7. thesysdev/openui\n\n**thesysdev/openui** — 如果你还没 star，那你可能错过了今天的船票。938 stars today 人已经上船了。\n\n⭐ 938 stars today | 📦 总星 26,976 | 🍴 1,754 | 💻 TypeScript\n[🔗 查看项目](https://github.com/thesysdev/openui)\n\n### 8. alibaba/open-code-review\n\n**alibaba/open-code-review** 今天拿了 433 stars today 颗星星，比某些人一辈子拿的赞还多 ⭐\n\n⭐ 433 stars today | 📦 总星 61,993 | 🍴 4,804 | 💻 Go\n[🔗 查看项目](https://github.com/alibaba/open-code-review)\n\n### 9. google-gemini/demolab\n\n**google-gemini/demolab** — Skills, prompts, and scripts used to build and reproduce Gemini model ... 翻译成人话就是：又一个「简单、快速、强大」的东西，而且这次可能是真的。\n\n⭐ 740 stars today | 📦 总星 10,898 | 🍴 670 | 💻 JavaScript\n[🔗 查看项目](https://github.com/google-gemini/demolab)\n\n### 10. future-agi/future-agi\n\n**future-agi/future-agi** — Open-source, end-to-end platform for evaluating, observing, ...  听起来像个周末项目，但它已经有 6,617 总星了。周末项目，认真的吗？\n\n⭐ 906 stars today | 📦 总星 6,617 | 🍴 804 | 💻 Python\n[🔗 查看项目](https://github.com/future-agi/future-agi)\n\n---\n\n## 🫡 荣誉提名\n\n- **sergebulaev/linkedin-skills** — Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sou...  ⭐ 71 stars today\n- **meta/astryx** — An open source design system that's fully customizable and agent ready  ⭐ 183 stars today\n- **RxinnotRstar/Rxinns-video-museum** — 收录某些奇怪的视频。  ⭐ 930 stars today\n- **opendatalab/MinerU** — Transforms complex documents like PDFs and Office docs into LLM-ready markdown/J...  ⭐ 71 stars today\n- **agegr/pi-web** — Web UI for the pi coding agent  ⭐ 157 stars today\n\n---\n\n下课！去给这些项目贡献 PR 吧——或者至少把 star 点了，给开发者一点心理安慰。\n\n---\n\n*🤖 本文由自动化脚本生成。幽默感如有冒犯，纯属巧合。数据来源：github.com/trending*",
+  "generated_at": "2026-12-27T06:21:45.430822+00:00"
+}
