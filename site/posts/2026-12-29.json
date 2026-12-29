@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-29",
+  "repos": [
+    {
+      "name": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "lang": "Python",
+      "stars_today": "1,492 stars today",
+      "total_stars": "11,548",
+      "forks": "963"
+    },
+    {
+      "name": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "desc": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "lang": "Python",
+      "stars_today": "1,853 stars today",
+      "total_stars": "23,041",
+      "forks": "2,994"
+    },
+    {
+      "name": "thisnick/agent-wechat",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "desc": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+      "lang": "Rust",
+      "stars_today": "841 stars today",
+      "total_stars": "4,343",
+      "forks": "1,863"
+    },
+    {
+      "name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "desc": "Autonomous Hacking Agent for Red Team",
+      "lang": "Python",
+      "stars_today": "1,546 stars today",
+      "total_stars": "28,833",
+      "forks": "5,070"
+    },
+    {
+      "name": "NVIDIA/warp",
+      "url": "https://github.com/NVIDIA/warp",
+      "desc": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+      "lang": "Python",
+      "stars_today": "680 stars today",
+      "total_stars": "8,845",
+      "forks": "875"
+    },
+    {
+      "name": "lusor-ai/lusor",
+      "url": "https://github.com/lusor-ai/lusor",
+      "desc": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+      "lang": "TypeScript",
+      "stars_today": "920 stars today",
+      "total_stars": "2,864",
+      "forks": "417"
+    },
+    {
+      "name": "google/or-tools",
+      "url": "https://github.com/google/or-tools",
+      "desc": "Google's Operations Research tools:",
+      "lang": "C++",
+      "stars_today": "605 stars today",
+      "total_stars": "16,727",
+      "forks": "2,802"
+    },
+    {
+      "name": "yushui2022/Moltskin-Browser",
+      "url": "https://github.com/yushui2022/Moltskin-Browser",
+      "desc": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+      "lang": "Python",
+      "stars_today": "532 stars today",
+      "total_stars": "1,896",
+      "forks": "296"
+    },
+    {
+      "name": "Panniantong/Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "desc": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "lang": "Python",
+      "stars_today": "2,232 stars today",
+      "total_stars": "129,210",
+      "forks": "11,633"
+    },
+    {
+      "name": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "desc": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "lang": "Python",
+      "stars_today": "1,071 stars today",
+      "total_stars": "88,679",
+      "forks": "7,176"
+    },
+    {
+      "name": "sergebulaev/linkedin-skills",
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "desc": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+      "lang": "Python",
+      "stars_today": "910 stars today",
+      "total_stars": "9,169",
+      "forks": "1,206"
+    }
+  ],
+  "blog_md": "# ⚡️ GitHub 热搜榜 2026-12-29：agent-sprite-forge 让 1,492 stars today 个开发者点了收藏\n\n> 📅 2026-12-29  |  🔍 共收录 11 个热门项目\n\n众所周知，GitHub Trending 是程序员界的「今日头条」。今日头条播报开始 📢\n\n---\n\n## 📊 今日统计\n\n主力语言：**Python**: 8 | **Rust**: 1 | **TypeScript**: 1 | **C++**: 1\n\n> Python 选手：pip install 一下，问题解决了一半。另一半是版本冲突。\n\n---\n\n## 🔥 热门项目 Top 10\n\n### 1. 0x0funky/agent-sprite-forge\n\n**0x0funky/agent-sprite-forge** — 如果你还没 star，那你可能错过了今天的船票。1,492 stars today 人已经上船了。\n\n⭐ 1,492 stars today | 📦 总星 11,548 | 🍴 963 | 💻 Python\n[🔗 查看项目](https://github.com/0x0funky/agent-sprite-forge)\n\n### 2. Thysrael/Horizon\n\n**Thysrael/Horizon** — 用 Python 写就。今天获得了 1,853 stars today 颗星，证明 Python 还活着且活得挺好。\n\n⭐ 1,853 stars today | 📦 总星 23,041 | 🍴 2,994 | 💻 Python\n[🔗 查看项目](https://github.com/Thysrael/Horizon)\n\n### 3. thisnick/agent-wechat\n\n**thisnick/agent-wechat** — Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenCla...  841 stars today 人今天被这个项目征服。它的存在证明了：好代码不需要 README 写三页。\n\n⭐ 841 stars today | 📦 总星 4,343 | 🍴 1,863 | 💻 Rust\n[🔗 查看项目](https://github.com/thisnick/agent-wechat)\n\n### 4. BitterSecurity/Decepticon\n\n**BitterSecurity/Decepticon** — Autonomous Hacking Agent for Red Team...  听起来像个周末项目，但它已经有 28,833 总星了。周末项目，认真的吗？\n\n⭐ 1,546 stars today | 📦 总星 28,833 | 🍴 5,070 | 💻 Python\n[🔗 查看项目](https://github.com/BitterSecurity/Decepticon)\n\n### 5. NVIDIA/warp\n\n**NVIDIA/warp** — A Python framework for GPU-accelerated simulation, robotics,...  听起来像个周末项目，但它已经有 8,845 总星了。周末项目，认真的吗？\n\n⭐ 680 stars today | 📦 总星 8,845 | 🍴 875 | 💻 Python\n[🔗 查看项目](https://github.com/NVIDIA/warp)\n\n### 6. lusor-ai/lusor\n\n**lusor-ai/lusor** — TypeScript 写的，当然好（不是）。Bring agents to mobile. Deploy real iPhones and Android devi...  920 stars today 人表示「先 star 为敬」。\n\n⭐ 920 stars today | 📦 总星 2,864 | 🍴 417 | 💻 TypeScript\n[🔗 查看项目](https://github.com/lusor-ai/lusor)\n\n### 7. google/or-tools\n\n**google/or-tools** — 用 C++ 写就。今天获得了 605 stars today 颗星，证明 C++ 还活着且活得挺好。\n\n⭐ 605 stars today | 📦 总星 16,727 | 🍴 2,802 | 💻 C++\n[🔗 查看项目](https://github.com/google/or-tools)\n\n### 8. yushui2022/Moltskin-Browser\n\n**yushui2022/Moltskin-Browser** 今天拿了 532 stars today 颗星星，比某些人一辈子拿的赞还多 ⭐\n\n⭐ 532 stars today | 📦 总星 1,896 | 🍴 296 | 💻 Python\n[🔗 查看项目](https://github.com/yushui2022/Moltskin-Browser)\n\n### 9. Panniantong/Agent-Reach\n\n**Panniantong/Agent-Reach** 今天拿了 2,232 stars today 颗星星，比某些人一辈子拿的赞还多 ⭐\n\n⭐ 2,232 stars today | 📦 总星 129,210 | 🍴 11,633 | 💻 Python\n[🔗 查看项目](https://github.com/Panniantong/Agent-Reach)\n\n### 10. opendatalab/MinerU\n\n**opendatalab/MinerU** — Transforms complex documents like PDFs and Office docs into LLM-ready markdown/J...  1,071 stars today 人今天被这个项目征服。它的存在证明了：好代码不需要 README 写三页。\n\n⭐ 1,071 stars today | 📦 总星 88,679 | 🍴 7,176 | 💻 Python\n[🔗 查看项目](https://github.com/opendatalab/MinerU)\n\n---\n\n## 🫡 荣誉提名\n\n- **sergebulaev/linkedin-skills** — Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sou...  ⭐ 910 stars today\n\n---\n\n以上就是今天的 GitHub 热搜。去 star 吧，反正你的 repo 列表已经 3000+ 了，不在乎多几个。\n\n---\n\n*🤖 本文由自动化脚本生成。幽默感如有冒犯，纯属巧合。数据来源：github.com/trending*",
+  "generated_at": "2026-12-29T07:35:38.422002+00:00"
+}
