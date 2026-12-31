@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-31",
+  "repos": [
+    {
+      "name": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "desc": "Cursor plugin specification and official plugins",
+      "lang": "TypeScript",
+      "stars_today": "2,574 stars today",
+      "total_stars": "33,278",
+      "forks": "3,534"
+    },
+    {
+      "name": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "lang": "Python",
+      "stars_today": "2,326 stars today",
+      "total_stars": "15,163",
+      "forks": "1,217"
+    },
+    {
+      "name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+      "lang": "Shell",
+      "stars_today": "1,689 stars today",
+      "total_stars": "362,779",
+      "forks": "30,673"
+    },
+    {
+      "name": "OpenBMB/VoxCPM",
+      "url": "https://github.com/OpenBMB/VoxCPM",
+      "desc": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+      "lang": "Python",
+      "stars_today": "495 stars today",
+      "total_stars": "46,933",
+      "forks": "5,302"
+    },
+    {
+      "name": "pbakaus/impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "desc": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "lang": "Rust",
+      "stars_today": "1,065 stars today",
+      "total_stars": "134,273",
+      "forks": "8,214"
+    },
+    {
+      "name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "desc": "Autonomous Hacking Agent for Red Team",
+      "lang": "Python",
+      "stars_today": "2,052 stars today",
+      "total_stars": "32,469",
+      "forks": "5,704"
+    },
+    {
+      "name": "infiniflow/ragflow",
+      "url": "https://github.com/infiniflow/ragflow",
+      "desc": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+      "lang": "Go",
+      "stars_today": "635 stars today",
+      "total_stars": "97,364",
+      "forks": "11,927"
+    },
+    {
+      "name": "thisnick/agent-wechat",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "desc": "Paused. Updates: thisnick.me/updates",
+      "lang": "HTML",
+      "stars_today": "1,024 stars today",
+      "total_stars": "5,815",
+      "forks": "2,353"
+    },
+    {
+      "name": "coreyhaines31/marketingskills",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "desc": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+      "lang": "JavaScript",
+      "stars_today": "313 stars today",
+      "total_stars": "70,143",
+      "forks": "10,502"
+    },
+    {
+      "name": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "desc": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "lang": "Python",
+      "stars_today": "403 stars today",
+      "total_stars": "90,022",
+      "forks": "7,244"
+    },
+    {
+      "name": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "desc": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "lang": "TypeScript",
+      "stars_today": "515 stars today",
+      "total_stars": "226,687",
+      "forks": "11,821"
+    },
+    {
+      "name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "desc": "An agentic skills framework & software development methodology that works.",
+      "lang": "Shell",
+      "stars_today": "541 stars today",
+      "total_stars": "346,298",
+      "forks": "30,679"
+    },
+    {
+      "name": "physicsdolphin/nv-uefi-unlocker",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "desc": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "lang": "Rust",
+      "stars_today": "1,170 stars today",
+      "total_stars": "6,432",
+      "forks": "484"
+    },
+    {
+      "name": "yushui2022/Moltskin-Browser",
+      "url": "https://github.com/yushui2022/Moltskin-Browser",
+      "desc": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+      "lang": "Python",
+      "stars_today": "520 stars today",
+      "total_stars": "2,961",
+      "forks": "438"
+    },
+    {
+      "name": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "desc": "The agent that grows with you",
+      "lang": "Python",
+      "stars_today": "776 stars today",
+      "total_stars": "278,394",
+      "forks": "63,974"
+    },
+    {
+      "name": "togg53192-cmd/jailbreaks",
+      "url": "https://github.com/togg53192-cmd/jailbreaks",
+      "desc": "LIST OF ALL MY JAILBREAKS",
+      "lang": "Unknown",
+      "stars_today": "1,164 stars today",
+      "total_stars": "33,324",
+      "forks": "6,863"
+    }
+  ],
+  "blog_md": "# 🌍 GitHub 今日战报：谁在提交代码，谁在制造 issue\n\n> 📅 2026-12-31  |  🔍 共收录 16 个热门项目\n\n又到了一天一度的「看看别人在卷什么」环节。准备好你的 star 键，Let's go 🚀\n\n---\n\n## 📊 今日统计\n\n主力语言：**Python**: 6 | **TypeScript**: 2 | **Shell**: 2 | **Rust**: 2 | **Go**: 1\n\n> Python 再次上榜。简单、优雅，唯一的问题是缩进错了会爆炸 🐍\n\n---\n\n## 🔥 热门项目 Top 10\n\n### 1. cursor/plugins\n\n**cursor/plugins** 今天拿了 2,574 stars today 颗星星，比某些人一辈子拿的赞还多 ⭐\n\n⭐ 2,574 stars today | 📦 总星 33,278 | 🍴 3,534 | 💻 TypeScript\n[🔗 查看项目](https://github.com/cursor/plugins)\n\n### 2. 0x0funky/agent-sprite-forge\n\n**0x0funky/agent-sprite-forge** — 如果你还没 star，那你可能错过了今天的船票。2,326 stars today 人已经上船了。\n\n⭐ 2,326 stars today | 📦 总星 15,163 | 🍴 1,217 | 💻 Python\n[🔗 查看项目](https://github.com/0x0funky/agent-sprite-forge)\n\n### 3. mattpocock/skills\n\n**mattpocock/skills** — Skills for Real Engineers. Straight from my .agents director...  听起来像个周末项目，但它已经有 362,779 总星了。周末项目，认真的吗？\n\n⭐ 1,689 stars today | 📦 总星 362,779 | 🍴 30,673 | 💻 Shell\n[🔗 查看项目](https://github.com/mattpocock/skills)\n\n### 4. OpenBMB/VoxCPM\n\n**OpenBMB/VoxCPM** — 用 Python 写就。今天获得了 495 stars today 颗星，证明 Python 还活着且活得挺好。\n\n⭐ 495 stars today | 📦 总星 46,933 | 🍴 5,302 | 💻 Python\n[🔗 查看项目](https://github.com/OpenBMB/VoxCPM)\n\n### 5. pbakaus/impeccable\n\n**pbakaus/impeccable** — Rust 写的，当然好（不是）。The design vocabulary for your coding agent. Steer with poli...  1,065 stars today 人表示「先 star 为敬」。\n\n⭐ 1,065 stars today | 📦 总星 134,273 | 🍴 8,214 | 💻 Rust\n[🔗 查看项目](https://github.com/pbakaus/impeccable)\n\n### 6. BitterSecurity/Decepticon\n\n**BitterSecurity/Decepticon** — 用 Python 写就。今天获得了 2,052 stars today 颗星，证明 Python 还活着且活得挺好。\n\n⭐ 2,052 stars today | 📦 总星 32,469 | 🍴 5,704 | 💻 Python\n[🔗 查看项目](https://github.com/BitterSecurity/Decepticon)\n\n### 7. infiniflow/ragflow\n\n**infiniflow/ragflow** — 如果你还没 star，那你可能错过了今天的船票。635 stars today 人已经上船了。\n\n⭐ 635 stars today | 📦 总星 97,364 | 🍴 11,927 | 💻 Go\n[🔗 查看项目](https://github.com/infiniflow/ragflow)\n\n### 8. thisnick/agent-wechat\n\n**thisnick/agent-wechat** — 如果你还没 star，那你可能错过了今天的船票。1,024 stars today 人已经上船了。\n\n⭐ 1,024 stars today | 📦 总星 5,815 | 🍴 2,353 | 💻 HTML\n[🔗 查看项目](https://github.com/thisnick/agent-wechat)\n\n### 9. coreyhaines31/marketingskills\n\n**coreyhaines31/marketingskills** — 如果你还没 star，那你可能错过了今天的船票。313 stars today 人已经上船了。\n\n⭐ 313 stars today | 📦 总星 70,143 | 🍴 10,502 | 💻 JavaScript\n[🔗 查看项目](https://github.com/coreyhaines31/marketingskills)\n\n### 10. opendatalab/MinerU\n\n**opendatalab/MinerU** — 如果你还没 star，那你可能错过了今天的船票。403 stars today 人已经上船了。\n\n⭐ 403 stars today | 📦 总星 90,022 | 🍴 7,244 | 💻 Python\n[🔗 查看项目](https://github.com/opendatalab/MinerU)\n\n---\n\n## 🫡 荣誉提名\n\n- **firecrawl/firecrawl** — Firecrawl is the knowledge infrastructure to make your agents smarter. It connec...  ⭐ 515 stars today\n- **obra/superpowers** — An agentic skills framework & software development methodology that works.  ⭐ 541 stars today\n- **physicsdolphin/nv-uefi-unlocker** — UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux H...  ⭐ 1,170 stars today\n- **yushui2022/Moltskin-Browser** — Open-source anti-detect fingerprint browser built on patched Chromium — isolated...  ⭐ 520 stars today\n- **NousResearch/hermes-agent** — The agent that grows with you  ⭐ 776 stars today\n\n---\n\n今天的播报就到这里。记得多喝水，少熬夜，代码跑得过初一跑不过十五。明天见 👋\n\n---\n\n*🤖 本文由自动化脚本生成。幽默感如有冒犯，纯属巧合。数据来源：github.com/trending*",
+  "generated_at": "2026-12-31T07:08:15.888565+00:00"
+}
