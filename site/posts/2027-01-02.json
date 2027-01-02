@@ -1,0 +1,142 @@
+{
+  "date": "2027-01-02",
+  "repos": [
+    {
+      "name": "physicsdolphin/nv-uefi-unlocker",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "desc": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "lang": "Rust",
+      "stars_today": "1,564 stars today",
+      "total_stars": "10,012",
+      "forks": "666"
+    },
+    {
+      "name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+      "lang": "Shell",
+      "stars_today": "1,051 stars today",
+      "total_stars": "365,213",
+      "forks": "30,871"
+    },
+    {
+      "name": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "desc": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "lang": "TypeScript",
+      "stars_today": "909 stars today",
+      "total_stars": "228,616",
+      "forks": "11,932"
+    },
+    {
+      "name": "t8y2/motty",
+      "url": "https://github.com/t8y2/motty",
+      "desc": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+      "lang": "Go",
+      "stars_today": "124 stars today",
+      "total_stars": "7,090",
+      "forks": "642"
+    },
+    {
+      "name": "AlexsJones/llmfit",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "desc": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "lang": "Rust",
+      "stars_today": "45 stars today",
+      "total_stars": "42,578",
+      "forks": "2,816"
+    },
+    {
+      "name": "OpenBMB/MiniCPM-o",
+      "url": "https://github.com/OpenBMB/MiniCPM-o",
+      "desc": "See, listen, and speak while thinking and acting.",
+      "lang": "Python",
+      "stars_today": "362 stars today",
+      "total_stars": "28,444",
+      "forks": "2,235"
+    },
+    {
+      "name": "KeygraphHQ/shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "desc": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "lang": "TypeScript",
+      "stars_today": "444 stars today",
+      "total_stars": "56,570",
+      "forks": "6,660"
+    },
+    {
+      "name": "soxoj/maigret",
+      "url": "https://github.com/soxoj/maigret",
+      "desc": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+      "lang": "Python",
+      "stars_today": "684 stars today",
+      "total_stars": "43,944",
+      "forks": "3,639"
+    },
+    {
+      "name": "google/osv-scanner",
+      "url": "https://github.com/google/osv-scanner",
+      "desc": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
+      "lang": "Go",
+      "stars_today": "144 stars today",
+      "total_stars": "12,738",
+      "forks": "983"
+    },
+    {
+      "name": "LadybirdBrowser/ladybird",
+      "url": "https://github.com/LadybirdBrowser/ladybird",
+      "desc": "Truly independent web browser",
+      "lang": "Rust",
+      "stars_today": "161 stars today",
+      "total_stars": "73,712",
+      "forks": "3,566"
+    },
+    {
+      "name": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "desc": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+      "lang": "Python",
+      "stars_today": "200 stars today",
+      "total_stars": "86,699",
+      "forks": "8,139"
+    },
+    {
+      "name": "huggingface/speech-to-speech",
+      "url": "https://github.com/huggingface/speech-to-speech",
+      "desc": "Build voice agents with open-source models",
+      "lang": "Python",
+      "stars_today": "195 stars today",
+      "total_stars": "14,888",
+      "forks": "1,821"
+    },
+    {
+      "name": "hatchet-dev/hatchet",
+      "url": "https://github.com/hatchet-dev/hatchet",
+      "desc": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+      "lang": "Go",
+      "stars_today": "309 stars today",
+      "total_stars": "9,226",
+      "forks": "626"
+    },
+    {
+      "name": "NVIDIA/SkillEvaluator",
+      "url": "https://github.com/NVIDIA/SkillEvaluator",
+      "desc": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+      "lang": "Python",
+      "stars_today": "177 stars today",
+      "total_stars": "6,052",
+      "forks": "531"
+    },
+    {
+      "name": "DavidHDev/react-bits",
+      "url": "https://github.com/DavidHDev/react-bits",
+      "desc": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+      "lang": "JavaScript",
+      "stars_today": "397 stars today",
+      "total_stars": "56,937",
+      "forks": "2,969"
+    }
+  ],
+  "blog_md": "# 🐼 GitHub 趋势速递 2027-01-02：15 个项目今天值得你 star\n\n> 📅 2027-01-02  |  🔍 共收录 15 个热门项目\n\n各位摸鱼选手请注意，今日 GitHub Trending 已更新。老板不在的时候看看正好 👀\n\n---\n\n## 📊 今日统计\n\n主力语言：**Python**: 5 | **Rust**: 3 | **Go**: 3 | **TypeScript**: 2 | **Shell**: 1\n\n> Python 选手：pip install 一下，问题解决了一半。另一半是版本冲突。\n\n---\n\n## 🔥 热门项目 Top 10\n\n### 1. physicsdolphin/nv-uefi-unlocker\n\n**physicsdolphin/nv-uefi-unlocker** — 如果你还没 star，那你可能错过了今天的船票。1,564 stars today 人已经上船了。\n\n⭐ 1,564 stars today | 📦 总星 10,012 | 🍴 666 | 💻 Rust\n[🔗 查看项目](https://github.com/physicsdolphin/nv-uefi-unlocker)\n\n### 2. mattpocock/skills\n\n**mattpocock/skills** — 用 Shell 写就。今天获得了 1,051 stars today 颗星，证明 Shell 还活着且活得挺好。\n\n⭐ 1,051 stars today | 📦 总星 365,213 | 🍴 30,871 | 💻 Shell\n[🔗 查看项目](https://github.com/mattpocock/skills)\n\n### 3. firecrawl/firecrawl\n\n**firecrawl/firecrawl** — 用 TypeScript 写就。今天获得了 909 stars today 颗星，证明 TypeScript 还活着且活得挺好。\n\n⭐ 909 stars today | 📦 总星 228,616 | 🍴 11,932 | 💻 TypeScript\n[🔗 查看项目](https://github.com/firecrawl/firecrawl)\n\n### 4. t8y2/motty\n\n**t8y2/motty** — Go 写的，当然好（不是）。SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in...  124 stars today 人表示「先 star 为敬」。\n\n⭐ 124 stars today | 📦 总星 7,090 | 🍴 642 | 💻 Go\n[🔗 查看项目](https://github.com/t8y2/motty)\n\n### 5. AlexsJones/llmfit\n\n**AlexsJones/llmfit** 今天拿了 45 stars today 颗星星，比某些人一辈子拿的赞还多 ⭐\n\n⭐ 45 stars today | 📦 总星 42,578 | 🍴 2,816 | 💻 Rust\n[🔗 查看项目](https://github.com/AlexsJones/llmfit)\n\n### 6. OpenBMB/MiniCPM-o\n\n**OpenBMB/MiniCPM-o** — See, listen, and speak while thinking and acting....  362 stars today 人今天被这个项目征服。它的存在证明了：好代码不需要 README 写三页。\n\n⭐ 362 stars today | 📦 总星 28,444 | 🍴 2,235 | 💻 Python\n[🔗 查看项目](https://github.com/OpenBMB/MiniCPM-o)\n\n### 7. KeygraphHQ/shannon\n\n**KeygraphHQ/shannon** 今天拿了 444 stars today 颗星星，比某些人一辈子拿的赞还多 ⭐\n\n⭐ 444 stars today | 📦 总星 56,570 | 🍴 6,660 | 💻 TypeScript\n[🔗 查看项目](https://github.com/KeygraphHQ/shannon)\n\n### 8. soxoj/maigret\n\n**soxoj/maigret** — 🕵️‍♂️ Collect a dossier on a person by username from 30K websites...  684 stars today 人今天被这个项目征服。它的存在证明了：好代码不需要 README 写三页。\n\n⭐ 684 stars today | 📦 总星 43,944 | 🍴 3,639 | 💻 Python\n[🔗 查看项目](https://github.com/soxoj/maigret)\n\n### 9. google/osv-scanner\n\n**google/osv-scanner** — Vulnerability scanner written in Go which uses the data prov...  听起来像个周末项目，但它已经有 12,738 总星了。周末项目，认真的吗？\n\n⭐ 144 stars today | 📦 总星 12,738 | 🍴 983 | 💻 Go\n[🔗 查看项目](https://github.com/google/osv-scanner)\n\n### 10. LadybirdBrowser/ladybird\n\n**LadybirdBrowser/ladybird** — 如果你还没 star，那你可能错过了今天的船票。161 stars today 人已经上船了。\n\n⭐ 161 stars today | 📦 总星 73,712 | 🍴 3,566 | 💻 Rust\n[🔗 查看项目](https://github.com/LadybirdBrowser/ladybird)\n\n---\n\n## 🫡 荣誉提名\n\n- **unslothai/unsloth** — Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, Deep...  ⭐ 200 stars today\n- **huggingface/speech-to-speech** — Build voice agents with open-source models  ⭐ 195 stars today\n- **hatchet-dev/hatchet** — 🪓 An orchestration engine for background tasks, AI agents, and durable workflows  ⭐ 309 stars today\n- **NVIDIA/SkillEvaluator** — Multi-tier framework for evaluating AI agent skills and plugins with quality gat...  ⭐ 177 stars today\n- **DavidHDev/react-bits** — The largest open-source library of animated, interactive, and customizable React...  ⭐ 397 stars today\n\n---\n\n如果你觉得这些项目不够有趣，不妨自己造一个——然后你就会发现，GitHub Trending 上的项目背后都是无数个不眠之夜。🌙\n\n---\n\n*🤖 本文由自动化脚本生成。幽默感如有冒犯，纯属巧合。数据来源：github.com/trending*",
+  "generated_at": "2027-01-02T06:57:50.515667+00:00"
+}
